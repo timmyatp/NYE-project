@@ -1,31 +1,45 @@
-# NYE Ticket Demand Intelligence — cookie-free starter
+# NYE Ticket Demand Intelligence
 
-A scheduled collector for NYE-related ticket-demand signals from selected public X timelines.
+A free scheduled monitor that collects public NYE ticket-demand signals and produces a ranked Markdown report plus JSON export.
 
-## Deploy
+## Sources
+- **Bluesky:** keyword search through its public AppView API (availability/rate limits may vary).
+- **Reddit:** public search RSS feeds.
+- **X:** public timelines of configured event/promoter accounts via XActions guest access. This is not global X keyword search.
 
-1. Upload/keep these files in the GitHub repository.
-2. Open **Actions → NYE demand monitor → Run workflow** to run manually, or wait for the 30-minute schedule.
-3. Review `report.md` and `data/latest.json` after a run.
+The classifier detects buyer requests (ISO/looking for/need tickets), ticket types, prices, quantities, urgency cues and recency. It groups matches by rough location/venue and scores them heuristically.
 
-## No X credentials required
+## Run
+1. Open the repository's Actions tab.
+2. Select **NYE demand monitor**.
+3. Click **Run workflow**.
+4. Open report.md and data/latest.json after completion.
 
-The collector uses XActions' guest-tier public timeline reads. It does not require your X auth cookie, CSRF token, or an X API key.
+It runs every 30 minutes and can also be manually triggered. GitHub Actions commits report artifacts back to main.
 
-## Important limitations
+## Credentials
+No X cookies, X API key, Bluesky login, Reddit login, or paid API credentials are required/configured.
 
-- Guest tier supports public profiles and public user timelines, not X's keyword search. The monitor watches a configured list of event/promoter accounts.
-- It does not currently fetch replies to promoter posts or discover all ticket-seeking posts across X. As a result, it is not a comprehensive demand-intelligence engine.
-- Its ticket-demand score is heuristic. Review each post manually; do not treat scores as verified demand.
-- The public account list in `src/monitor.js` can be changed to fit the events/regions you care about.
-- X endpoints can change, and access may be rate-limited. The collector waits between account reads.
-- GitHub Actions is a scheduled runner, not a continuously running server.
+## Configuration
+Environment values:
+- WINDOW_HOURS — lookback window, default 48.
+- MAX_POSTS_PER_ACCOUNT — X public posts per source, default 40.
+- SEARCH_LIMIT — Bluesky result count per term, capped at 100.
+- X_SOURCES — comma-separated public X handles.
+- SEARCH_TERMS — pipe-separated phrases searched on Bluesky and Reddit.
+
+## Limitations
+- X guest access supports public timelines, not global keyword search. X-wide search requires authenticated session or supported paid API; the project does not bypass access controls.
+- Bluesky and Reddit are independent platforms and do not represent all X users or the total ticket resale market.
+- Public feeds may throttle, deny access, or change. Errors appear in Actions logs.
+- Scoring is heuristic; duplicate accounts, resellers, scams, sarcastic posts and ambiguous event names may distort signals. Treat it as lead discovery, not verified demand.
+- Zero matches does not mean zero demand.
+- GitHub Actions is scheduled execution, not a continuously running service.
 
 ## Local run
+Requires Node.js 20+.
 
-Requires Node.js 20+:
-
-```bash
+~~~bash
 npm install
 npm start
-```
+~~~
