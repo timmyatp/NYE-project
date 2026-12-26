@@ -1,0 +1,8 @@
+{
+  "name": "nye-demand-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node src/monitor.js" },
+  "dependencies": { "xactions": "^3.5.0" }
+}
