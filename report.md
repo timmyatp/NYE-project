@@ -1,10 +1,10 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2026-12-26T22:08:28.562Z · lookback 48h
+Generated: 2026-12-26T22:57:02.764Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 48 unique posts; 1 NYE market matches; 1 buyer-request signals.
+**Collected:** 50 unique posts; 1 NYE market matches; 1 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
