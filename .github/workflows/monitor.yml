@@ -1,0 +1,31 @@
+name: NYE demand monitor
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+permissions:
+  contents: write
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm install
+      - run: npm start
+        env:
+          WINDOW_HOURS: 48
+          MAX_RESULTS_PER_QUERY: 50
+          X_COOKIE: ${{ secrets.X_COOKIE }}
+          X_CSRF_TOKEN: ${{ secrets.X_CSRF_TOKEN }}
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add report.md data/latest.json
+          git commit -m "Update NYE demand report" || echo "No report changes"
+          git push
