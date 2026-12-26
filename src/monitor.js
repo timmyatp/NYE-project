@@ -1,94 +1,23 @@
 import { Scraper } from "xactions/client";
 import fs from "node:fs";
 
-const WINDOW_HOURS = Number(process.env.WINDOW_HOURS || 48);
-const MAX_POSTS_PER_ACCOUNT = Number(process.env.MAX_POSTS_PER_ACCOUNT || 40);
-const REPORT_PATH = process.env.REPORT_PATH || "report.md";
-const OUT_JSON = "data/latest.json";
-
-// Public accounts only. Public timelines are supported by XActions' guest tier.
-const SOURCES = [
-  "dicefm", "residentadvisor", "posh_vip", "shotgun_live", "skiddle", "fatsoma"
-];
-
-function textOf(p) { return String(p?.text || p?.fullText || p?.content || ""); }
-function idOf(p) { return String(p?.id || p?.tweetId || p?.rest_id || ""); }
-function userOf(p) { return String(p?.username || p?.user?.username || p?.author?.username || p?.screenName || "unknown").toLowerCase(); }
-function urlOf(p) {
-  if (p?.url) return p.url;
-  const id=idOf(p), user=userOf(p);
-  return id ? `https://x.com/${user}/status/${id}` : "";
-}
-function dateOf(p) {
-  const raw=p?.createdAt || p?.created_at || p?.timestamp;
-  if (!raw) return null;
-  const d=typeof raw==="number" ? new Date(raw < 1e12 ? raw*1000 : raw) : new Date(raw);
-  return Number.isNaN(d.getTime()) ? null : d;
-}
-function withinWindow(p) {
-  const d=dateOf(p);
-  return d && Date.now()-d.getTime()<=WINDOW_HOURS*3600000 && d.getTime()<=Date.now()+300000;
-}
-function buyerSignals(t) {
-  const s=t.toLowerCase();
-  const buyer=/\b(iso|in search of|looking for tickets|need tickets|anyone selling|any tickets available|want tickets|trying to get)\b/.test(s);
-  const event=/\b(nye|new years eve|new year's eve)\b/.test(s);
-  const qty=(s.match(/\b([1-4])\s*(?:tickets?|tix|pax)\b/)||[])[1];
-  const ticketType=/\b(vip|ga|general admission|backstage|early entry|late entry)\b/i.exec(t)?.[0]||"unspecified";
-  const price=(s.match(/(?:[$£]\s?\d{1,4}|\d{1,4}\s?(?:usd|gbp|dollars|pounds))\b/i)||[])[0]||"not mentioned";
-  return {buyer:buyer&&event,quantity:qty?Number(qty):1,ticketType,price};
-}
-function eventKey(t) {
-  const cities=["NYC","New York","Brooklyn","Miami","Los Angeles","LA","Chicago","Las Vegas","Vegas","San Francisco","SF","Austin","London","Manchester","Bristol","Leeds","Glasgow","Liverpool","Birmingham"];
-  const city=cities.find(c=>t.toLowerCase().includes(c.toLowerCase()))||"City unclear";
-  const venue=(t.match(/\b(?:at|@)\s+([A-Z][\w'&.-]*(?:\s+[A-Z][\w'&.-]*){0,4})/)||[])[1]||"Venue unclear";
-  return `${city} — ${venue}`;
-}
-function score(g) {
-  return Math.round((g.buyers.size+g.ticketCount*0.25+g.last24*0.35+g.specific*0.2)*10)/10;
-}
-
-async function main() {
-  const scraper=new Scraper(); // no cookies/session credentials
-  const all=new Map();
-  for (const username of SOURCES) {
-    try {
-      let count=0;
-      for await (const p of scraper.getTweets(username,MAX_POSTS_PER_ACCOUNT)) {
-        const id=idOf(p);
-        if (!id || !withinWindow(p)) continue;
-        all.set(id,{...p,sourceAccount:username});
-        if (++count>=MAX_POSTS_PER_ACCOUNT) break;
-      }
-      console.log(`Collected public timeline for @${username}: ${count} recent posts`);
-    } catch(e) {
-      console.warn(`Public timeline unavailable for @${username}: ${e?.message||e}`);
-    }
-    await new Promise(r=>setTimeout(r,1500)); // be conservative with requests
-  }
-  const groups=new Map(), buyerRows=[];
-  for (const p of all.values()) {
-    const t=textOf(p), signal=buyerSignals(t);
-    if (!signal.buyer) continue;
-    const key=eventKey(t);
-    if (!groups.has(key)) groups.set(key,{key,buyers:new Set(),ticketCount:0,last24:0,specific:0,requests:[],links:[]});
-    const g=groups.get(key), user=userOf(p), d=dateOf(p);
-    g.buyers.add(user); g.ticketCount+=signal.quantity;
-    if (d && Date.now()-d.getTime()<=24*3600000) g.last24++;
-    if (signal.ticketType!=="unspecified"||signal.price!=="not mentioned") g.specific++;
-    const request={username:user,text:t,quantity:signal.quantity,ticketType:signal.ticketType,price:signal.price,date:d?.toISOString()||"",url:urlOf(p),sourceAccount:p.sourceAccount};
-    g.requests.push(request);g.links.push(urlOf(p));buyerRows.push(request);
-  }
-  const ranked=[...groups.values()].map(g=>({...g,buyers:[...g.buyers],uniqueBuyers:g.buyers.size,score:score(g)})).sort((a,b)=>b.score-a.score).slice(0,10);
-  fs.mkdirSync("data",{recursive:true});
-  fs.writeFileSync(OUT_JSON,JSON.stringify({generatedAt:new Date().toISOString(),windowHours:WINDOW_HOURS,sourceAccounts:SOURCES,uniquePosts:all.size,ranked,buyerRows},null,2));
-  let md=`# NYE Ticket Demand Intelligence\n\nGenerated: ${new Date().toISOString()} · Window: ${WINDOW_HOURS}h\n\n**Collection mode:** X guest access, public timelines only; no personal cookies or API key. Sources: ${SOURCES.map(x=>"@"+x).join(", ")}.\n\n**Critical limitation:** this only sees posts made by these source accounts. It does not search all X posts or automatically collect replies/comments. Therefore it is a source-feed monitor, not comprehensive market-wide demand discovery. Scores are heuristic and need manual validation.\n\n`;
-  if(!ranked.length) md+="No buyer-request signals found in the public source timelines during this window. This does not imply zero demand.\n";
-  ranked.forEach((g,i)=>{
-    md+=`## ${i+1}. ${g.key}\n\n- Demand score: **${g.score}**\n- Unique accounts: **${g.uniqueBuyers}**\n- Estimated ticket count: **${g.ticketCount}**\n\n`;
-    g.requests.slice(0,10).forEach(r=>md+=`- @${r.username} (on @${r.sourceAccount} feed): ${r.quantity} ticket(s), ${r.ticketType}, price ${r.price}. [Post](${r.url}) — ${r.text.replace(/\n/g," ")}\n`);
-    md+="\n";
-  });
-  fs.writeFileSync(REPORT_PATH,md);console.log(md);
-}
+const HOURS=Number(process.env.WINDOW_HOURS||48), X_LIMIT=Number(process.env.MAX_POSTS_PER_ACCOUNT||40), SEARCH_LIMIT=Number(process.env.SEARCH_LIMIT||100);
+const REPORT=process.env.REPORT_PATH||"report.md";
+const SOURCES=(process.env.X_SOURCES||"dicefm,residentadvisor,posh_vip,shotgun_live,skiddle,fatsoma").split(",").map(x=>x.trim().replace(/^@/,"")).filter(Boolean);
+const TERMS=(process.env.SEARCH_TERMS||"NYE tickets|New Year's Eve tickets|NYE ticket resale|looking for NYE tickets|ISO NYE tickets|New Year Eve party tickets|NYE sold out").split("|").map(x=>x.trim()).filter(Boolean);
+const textOf=p=>String(p?.text||p?.fullText||p?.content||p?.title||"");
+const idOf=p=>String(p?.id||p?.tweetId||p?.rest_id||p?.uri||p?.guid||p?.link||"");
+const userOf=p=>String(p?.username||p?.user?.username||p?.author?.username||p?.author?.handle||p?.screenName||"unknown").toLowerCase();
+function dateOf(p){const raw=p?.createdAt||p?.created_at||p?.timestamp||p?.published||p?.updated||p?.record?.createdAt;if(!raw)return null;const d=typeof raw==="number"?new Date(raw<1e12?raw*1000:raw):new Date(raw);return Number.isNaN(d.getTime())?null:d;}
+function recent(p){const d=dateOf(p);return d&&Date.now()-d.getTime()<=HOURS*3600000&&d.getTime()<=Date.now()+300000;}
+function signals(t){const s=t.toLowerCase(),event=/\b(nye|new years eve|new year's eve|31st december|dec 31|december 31)\b/.test(s),buyer=/\b(iso|in search of|looking for|need|anyone selling|any tickets available|want tickets|trying to get|willing to buy|buying|selling my|selling 2|selling 1)\b/.test(s),explicit=/\b(sold out|sell out|selling fast|waitlist|waiting list|tickets gone|last tickets|demand is high)\b/.test(s),qty=Number((s.match(/\b([1-8])\s*(?:tickets?|tix|pax)\b/)||[])[1]||1),type=/\b(vip|ga|general admission|backstage|early entry|late entry|standing|seated)\b/i.exec(t)?.[0]||"unspecified",price=(s.match(/(?:[$£€₦]\s?\d{1,5}|\d{1,5}\s?(?:usd|gbp|eur|ngn|dollars|pounds|naira))\b/i)||[])[0]||"not mentioned";return {event,buyer:buyer&&event,signal:event&&(buyer||explicit),explicit,qty,type,price};}
+function eventKey(t){const cities=["New York","NYC","Brooklyn","Miami","Los Angeles","Chicago","Las Vegas","San Francisco","Austin","London","Manchester","Bristol","Leeds","Glasgow","Liverpool","Birmingham","Lagos","Abuja","Accra","Dubai","Toronto","Amsterdam","Berlin","Paris"],city=cities.find(c=>t.toLowerCase().includes(c.toLowerCase()))||"Location unclear",venue=(t.match(/\b(?:at|@)\s+([A-Z][\w'&.-]*(?:\s+[A-Z][\w'&.-]*){0,4})/)||[])[1]||"Event unclear";return city+" — "+venue;}
+function postUrl(p,source){if(p?.url)return p.url;if(p?.link)return p.link;const id=idOf(p);if(source==="X"&&id)return "https://x.com/"+userOf(p)+"/status/"+id;if(source==="Bluesky"&&p?.uri)return "https://bsky.app/profile/"+userOf(p)+"/post/"+p.uri.split("/").pop();return "";}
+async function get(url,headers={}){const r=await fetch(url,{headers:{"User-Agent":"NYE-Demand-Intelligence/1.0 (public feeds)",...headers}});if(!r.ok)throw new Error("HTTP "+r.status);return r;}
+async function collectBluesky(posts){for(const term of TERMS){try{const url="https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?"+new URLSearchParams({q:term,sort:"latest",limit:String(Math.min(SEARCH_LIMIT,100))}),data=await(await get(url,{Accept:"application/json"})).json();for(const item of data.posts||[]){const p=item.post||item,rec=p.record||{},n={id:p.uri||p.cid,uri:p.uri,text:rec.text||p.text||"",createdAt:rec.createdAt||p.indexedAt,username:p.author?.handle||"unknown",url:"https://bsky.app/profile/"+(p.author?.handle||"unknown")+"/post/"+(p.uri||"").split("/").pop(),source:"Bluesky",sourceAccount:"keyword: "+term,likes:p.likeCount||0,reposts:p.repostCount||0};if(recent(n))posts.set("bsky:"+n.id,n);}console.log("Bluesky search ["+term+"]: "+(data.posts||[]).length);}catch(e){console.warn("Bluesky search failed for "+term+": "+e.message);}await new Promise(r=>setTimeout(r,900));}}
+function xmlText(s){return s.replace(/<!\[CDATA\[|\]\]>/g,"").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'");}
+async function collectReddit(posts){for(const term of TERMS){try{const url="https://www.reddit.com/search.rss?"+new URLSearchParams({q:term,sort:"new",t:"week"}),xml=await(await get(url,{Accept:"application/rss+xml, application/xml, text/xml"})).text(),entries=[...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(m=>m[1]);for(const e of entries){const val=tag=>{const m=e.match(new RegExp("<"+tag+"[^>]*>([\\s\\S]*?)</"+tag+">"));return m?xmlText(m[1]):"";},link=val("link"),id=val("id"),p={id:id||link,text:val("title")+" "+val("content"),createdAt:val("updated")||val("published"),username:"Reddit user",url:link,source:"Reddit",sourceAccount:"search: "+term};if(recent(p))posts.set("reddit:"+p.id,p);}console.log("Reddit RSS ["+term+"]: "+entries.length);}catch(e){console.warn("Reddit search failed for "+term+": "+e.message);}await new Promise(r=>setTimeout(r,1100));}}
+async function collectX(posts){const scraper=new Scraper();for(const username of SOURCES){try{let n=0;for await(const raw of scraper.getTweets(username,X_LIMIT)){const id=idOf(raw);if(!id||!recent(raw))continue;posts.set("x:"+id,{...raw,id,source:"X",sourceAccount:"@"+username,url:postUrl(raw,"X")});if(++n>=X_LIMIT)break;}console.log("X public feed @"+username+": "+n);}catch(e){console.warn("X public timeline @"+username+" failed: "+e.message);}await new Promise(r=>setTimeout(r,1500));}}
+function reportData(posts){const rows=[],buyers=[];for(const p of posts.values()){const t=textOf(p),s=signals(t);if(!s.signal)continue;const row={source:p.source,account:p.sourceAccount,username:userOf(p),date:dateOf(p)?.toISOString()||"",text:t,link:postUrl(p,p.source),buyer:s.buyer,quantity:s.buyer?s.qty:0,ticketType:s.type,price:s.price,explicit:s.explicit,likes:p.likes||0,reposts:p.reposts||0};rows.push(row);if(s.buyer)buyers.push(row);}const groups=new Map();for(const row of rows){const key=eventKey(row.text);if(!groups.has(key))groups.set(key,{event:key,buyers:new Set(),tickets:0,count:0,recent24:0,specific:0,urgent:0,posts:[]});const g=groups.get(key);g.count++;g.posts.push(row);if(row.buyer){g.buyers.add(row.username);g.tickets+=row.quantity;}if(row.date&&Date.now()-new Date(row.date).getTime()<=86400000)g.recent24++;if(row.ticketType!=="unspecified"||row.price!=="not mentioned")g.specific++;if(row.explicit)g.urgent++;}const ranked=[...groups.values()].map(g=>({event:g.event,uniqueBuyerAccounts:g.buyers.size,estimatedTicketRequests:g.tickets,totalSignals:g.count,signalsLast24h:g.recent24,explicitUrgencySignals:g.urgent,score:Math.round((g.buyers.size+g.tickets*.25+g.recent24*.35+g.specific*.2+g.urgent*.25)*10)/10,posts:g.posts})).sort((a,b)=>b.score-a.score).slice(0,20);return {generatedAt:new Date().toISOString(),windowHours:HOURS,sourceAccounts:SOURCES,searchTerms:TERMS,postsCollected:posts.size,marketSignals:rows.length,buyerRequestSignals:buyers.length,ranked,buyerRows:buyers,allSignals:rows};}
+async function main(){const posts=new Map();await Promise.all([collectBluesky(posts),collectReddit(posts)]);await collectX(posts);const data=reportData(posts);fs.mkdirSync("data",{recursive:true});fs.writeFileSync("data/latest.json",JSON.stringify(data,null,2));let md="# NYE Ticket Demand Intelligence\n\nGenerated: "+data.generatedAt+" · lookback "+HOURS+"h\n\n**Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.\n\n**Collected:** "+data.postsCollected+" unique posts; "+data.marketSignals+" NYE market matches; "+data.buyerRequestSignals+" buyer-request signals.\n\n**Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.\n\n";if(!data.ranked.length)md+="No matching posts collected. Check Actions logs for source errors.\n";data.ranked.forEach((g,i)=>{md+="## "+(i+1)+". "+g.event+"\n\n- Score: **"+g.score+"**\n- Distinct buyer accounts: **"+g.uniqueBuyerAccounts+"**\n- Estimated ticket requests: **"+g.estimatedTicketRequests+"**\n- All matches: **"+g.totalSignals+"** · last 24h: **"+g.signalsLast24h+"**\n\n";g.posts.slice(0,15).forEach(p=>{md+="- **"+p.source+" / "+p.username+"** · "+(p.buyer?p.quantity+" ticket(s)":"market signal")+" · "+p.ticketType+" · "+p.price+" · "+(p.link?"[Open post]("+p.link+")":"link unavailable")+"\n  "+p.text.replace(/\n/g," ").slice(0,650)+"\n";});md+="\n";});md+="\nFull post rows and metadata are exported in data/latest.json.\n";fs.writeFileSync(REPORT,md);console.log(md);}
 main().catch(e=>{console.error(e);process.exit(1);});
