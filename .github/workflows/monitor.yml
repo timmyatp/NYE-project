@@ -8,18 +8,20 @@ permissions:
 jobs:
   monitor:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
-      - run: npm install
-      - run: npm start
+      - name: Install dependencies
+        run: npm install
+      - name: Collect and rank public signals
+        run: npm start
         env:
           WINDOW_HOURS: 48
           MAX_POSTS_PER_ACCOUNT: 40
+          SEARCH_LIMIT: 100
       - name: Commit report
         run: |
           git config user.name "github-actions[bot]"
