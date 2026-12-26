@@ -19,9 +19,7 @@ jobs:
       - run: npm start
         env:
           WINDOW_HOURS: 48
-          MAX_RESULTS_PER_QUERY: 50
-          X_COOKIE: ${{ secrets.X_COOKIE }}
-          X_CSRF_TOKEN: ${{ secrets.X_CSRF_TOKEN }}
+          MAX_POSTS_PER_ACCOUNT: 40
       - name: Commit report
         run: |
           git config user.name "github-actions[bot]"
