@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:29:24.101Z",
+  "generatedAt": "2026-12-27T20:56:39.645Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,19 +18,34 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 59,
-  "marketSignals": 1,
+  "postsCollected": 61,
+  "marketSignals": 2,
   "buyerRequestSignals": 0,
   "ranked": [
     {
       "event": "Location unclear — Event unclear",
       "uniqueBuyerAccounts": 0,
       "estimatedTicketRequests": 0,
-      "totalSignals": 1,
-      "signalsLast24h": 1,
-      "explicitUrgencySignals": 1,
-      "score": 0.6,
+      "totalSignals": 2,
+      "signalsLast24h": 2,
+      "explicitUrgencySignals": 2,
+      "score": 1.4,
       "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: New Year's Eve tickets",
+          "username": "grownupmagic.bsky.social",
+          "date": "2026-12-27T19:55:22.629Z",
+          "text": "Magic Kingdom one-day tickets are sold out for New Year's Eve, but Fantasy in the Sky also runs December 30 at 6:30 and 11:50 PM. One-day tickets for the 30th were $214 as of December 26. Would you pay it, yes or no? #magickingdom #disneyworld",
+          "link": "https://bsky.app/profile/grownupmagic.bsky.social/post/3n5ofs27il727",
+          "buyer": false,
+          "quantity": 0,
+          "ticketType": "unspecified",
+          "price": "$214",
+          "explicit": true,
+          "likes": 1,
+          "reposts": 0
+        },
         {
           "source": "Bluesky",
           "account": "keyword: NYE sold out",
@@ -51,6 +66,21 @@
   ],
   "buyerRows": [],
   "allSignals": [
+    {
+      "source": "Bluesky",
+      "account": "keyword: New Year's Eve tickets",
+      "username": "grownupmagic.bsky.social",
+      "date": "2026-12-27T19:55:22.629Z",
+      "text": "Magic Kingdom one-day tickets are sold out for New Year's Eve, but Fantasy in the Sky also runs December 30 at 6:30 and 11:50 PM. One-day tickets for the 30th were $214 as of December 26. Would you pay it, yes or no? #magickingdom #disneyworld",
+      "link": "https://bsky.app/profile/grownupmagic.bsky.social/post/3n5ofs27il727",
+      "buyer": false,
+      "quantity": 0,
+      "ticketType": "unspecified",
+      "price": "$214",
+      "explicit": true,
+      "likes": 1,
+      "reposts": 0
+    },
     {
       "source": "Bluesky",
       "account": "keyword: NYE sold out",
