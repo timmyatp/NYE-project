@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:14:11.963Z",
+  "generatedAt": "2026-12-27T16:29:24.101Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,36 +18,10 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 54,
-  "marketSignals": 2,
-  "buyerRequestSignals": 1,
+  "postsCollected": 59,
+  "marketSignals": 1,
+  "buyerRequestSignals": 0,
   "ranked": [
-    {
-      "event": "London — Event unclear",
-      "uniqueBuyerAccounts": 1,
-      "estimatedTicketRequests": 1,
-      "totalSignals": 1,
-      "signalsLast24h": 0,
-      "explicitUrgencySignals": 1,
-      "score": 1.5,
-      "posts": [
-        {
-          "source": "Bluesky",
-          "account": "keyword: New Year's Eve tickets",
-          "username": "i-journey.bsky.social",
-          "date": "2026-12-25T13:00:36.000Z",
-          "text": "No Ticket for London’s Fireworks? Primrose Hill Won’t Save You\n\nPrimrose Hill will be closed from December 30 to January 1 and the Thames is for ticket holders only, so visitors who want London's New Year's Eve fireworks need to book the last tickets or plan ahead....",
-          "link": "https://bsky.app/profile/i-journey.bsky.social/post/3n5inojgz752d",
-          "buyer": true,
-          "quantity": 1,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": true,
-          "likes": 1,
-          "reposts": 0
-        }
-      ]
-    },
     {
       "event": "Location unclear — Event unclear",
       "uniqueBuyerAccounts": 0,
@@ -75,39 +49,8 @@
       ]
     }
   ],
-  "buyerRows": [
-    {
-      "source": "Bluesky",
-      "account": "keyword: New Year's Eve tickets",
-      "username": "i-journey.bsky.social",
-      "date": "2026-12-25T13:00:36.000Z",
-      "text": "No Ticket for London’s Fireworks? Primrose Hill Won’t Save You\n\nPrimrose Hill will be closed from December 30 to January 1 and the Thames is for ticket holders only, so visitors who want London's New Year's Eve fireworks need to book the last tickets or plan ahead....",
-      "link": "https://bsky.app/profile/i-journey.bsky.social/post/3n5inojgz752d",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": true,
-      "likes": 1,
-      "reposts": 0
-    }
-  ],
+  "buyerRows": [],
   "allSignals": [
-    {
-      "source": "Bluesky",
-      "account": "keyword: New Year's Eve tickets",
-      "username": "i-journey.bsky.social",
-      "date": "2026-12-25T13:00:36.000Z",
-      "text": "No Ticket for London’s Fireworks? Primrose Hill Won’t Save You\n\nPrimrose Hill will be closed from December 30 to January 1 and the Thames is for ticket holders only, so visitors who want London's New Year's Eve fireworks need to book the last tickets or plan ahead....",
-      "link": "https://bsky.app/profile/i-journey.bsky.social/post/3n5inojgz752d",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": true,
-      "likes": 1,
-      "reposts": 0
-    },
     {
       "source": "Bluesky",
       "account": "keyword: NYE sold out",
