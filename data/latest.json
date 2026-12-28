@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:56:39.645Z",
+  "generatedAt": "2026-12-28T00:38:49.918Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,7 +18,7 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 61,
+  "postsCollected": 54,
   "marketSignals": 2,
   "buyerRequestSignals": 0,
   "ranked": [
@@ -27,9 +27,9 @@
       "uniqueBuyerAccounts": 0,
       "estimatedTicketRequests": 0,
       "totalSignals": 2,
-      "signalsLast24h": 2,
+      "signalsLast24h": 1,
       "explicitUrgencySignals": 2,
-      "score": 1.4,
+      "score": 1.1,
       "posts": [
         {
           "source": "Bluesky",
