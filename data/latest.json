@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:38:49.918Z",
+  "generatedAt": "2026-12-28T07:45:07.840Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,8 +18,8 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 54,
-  "marketSignals": 2,
+  "postsCollected": 52,
+  "marketSignals": 3,
   "buyerRequestSignals": 0,
   "ranked": [
     {
@@ -62,10 +62,51 @@
           "reposts": 0
         }
       ]
+    },
+    {
+      "event": "Location unclear — Halifax's",
+      "uniqueBuyerAccounts": 0,
+      "estimatedTicketRequests": 0,
+      "totalSignals": 1,
+      "signalsLast24h": 1,
+      "explicitUrgencySignals": 1,
+      "score": 0.6,
+      "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: NYE sold out",
+          "username": "nightshadehalifax.bsky.social",
+          "date": "2026-12-28T02:55:11.381Z",
+          "text": "NYE is this Thursday! Come ring in the New Year at Halifax's wildest and kinkiest party! The current count is over 75% sold out which means we have fewer than 50 tickets! If we sell out before Thursday there will only be limited returned tickets available at the door.\nwww.NightshadeHalifax.com",
+          "link": "https://bsky.app/profile/nightshadehalifax.bsky.social/post/3n5p5apvchc2h",
+          "buyer": false,
+          "quantity": 0,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": true,
+          "likes": 0,
+          "reposts": 0
+        }
+      ]
     }
   ],
   "buyerRows": [],
   "allSignals": [
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE sold out",
+      "username": "nightshadehalifax.bsky.social",
+      "date": "2026-12-28T02:55:11.381Z",
+      "text": "NYE is this Thursday! Come ring in the New Year at Halifax's wildest and kinkiest party! The current count is over 75% sold out which means we have fewer than 50 tickets! If we sell out before Thursday there will only be limited returned tickets available at the door.\nwww.NightshadeHalifax.com",
+      "link": "https://bsky.app/profile/nightshadehalifax.bsky.social/post/3n5p5apvchc2h",
+      "buyer": false,
+      "quantity": 0,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 0,
+      "reposts": 0
+    },
     {
       "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
