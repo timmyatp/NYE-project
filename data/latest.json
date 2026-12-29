@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:53:08.776Z",
+  "generatedAt": "2026-12-29T17:44:14.224Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,18 +18,18 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 63,
-  "marketSignals": 3,
+  "postsCollected": 81,
+  "marketSignals": 6,
   "buyerRequestSignals": 1,
   "ranked": [
     {
       "event": "Location unclear — Event unclear",
       "uniqueBuyerAccounts": 1,
       "estimatedTicketRequests": 1,
-      "totalSignals": 2,
-      "signalsLast24h": 1,
-      "explicitUrgencySignals": 2,
-      "score": 2.3,
+      "totalSignals": 3,
+      "signalsLast24h": 2,
+      "explicitUrgencySignals": 3,
+      "score": 2.9,
       "posts": [
         {
           "source": "Bluesky",
@@ -49,6 +49,21 @@
         {
           "source": "Bluesky",
           "account": "keyword: NYE sold out",
+          "username": "evntsplug.bsky.social",
+          "date": "2026-12-29T15:31:53.146Z",
+          "text": "ASTORIA, WE DID IT! OFFICIALLY SOLD OUT!\n\nThe countdown to 2027 just got even BIGGER! 🥂 CODE Astoria is completely SOLD OUT for NYE! Huge thanks to everyone joining us for this unforgettable celebration featuring SPINKING PEREIRA and an all-star DJ lineup. 🎶✨\n\nSee you on the dance floor! 🖤",
+          "link": "https://bsky.app/profile/evntsplug.bsky.social/post/3n5sxyr2uqc2x",
+          "buyer": false,
+          "quantity": 0,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": true,
+          "likes": 0,
+          "reposts": 0
+        },
+        {
+          "source": "Bluesky",
+          "account": "keyword: NYE sold out",
           "username": "afi1955.bsky.social",
           "date": "2026-12-29T09:43:07.592Z",
           "text": "We have only had chateaubriand once, last year at on Dartmoor. It was sublime helped by being cooked so well over wood in a chimney. As we’ve been a bit unwell I thought I’d get one for NYE but never expecting Ocado would deliver today as they’d be sold out. We’ll we got one! Now looking for recipe.",
@@ -58,7 +73,59 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 0,
+          "likes": 1,
+          "reposts": 0
+        }
+      ]
+    },
+    {
+      "event": "London — Event unclear",
+      "uniqueBuyerAccounts": 0,
+      "estimatedTicketRequests": 0,
+      "totalSignals": 1,
+      "signalsLast24h": 1,
+      "explicitUrgencySignals": 1,
+      "score": 0.6,
+      "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: NYE sold out",
+          "username": "london.gov.uk",
+          "date": "2026-12-29T13:58:03.216Z",
+          "text": "Reminder: tickets to this year’s New Year’s Eve fireworks are officially sold out.\n \nTicketmaster is the only official ticket partner for London's NYE fireworks. Be wary of anyone offering tickets through social media, even if the deal looks tempting.",
+          "link": "https://bsky.app/profile/london.gov.uk/post/3n5ssqwqay22k",
+          "buyer": false,
+          "quantity": 0,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": true,
+          "likes": 12,
+          "reposts": 6
+        }
+      ]
+    },
+    {
+      "event": "Location unclear — Signature Brew",
+      "uniqueBuyerAccounts": 0,
+      "estimatedTicketRequests": 0,
+      "totalSignals": 1,
+      "signalsLast24h": 1,
+      "explicitUrgencySignals": 1,
+      "score": 0.6,
+      "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: New Year's Eve tickets",
+          "username": "hdiflondon.bsky.social",
+          "date": "2026-12-29T13:11:34.491Z",
+          "text": "Selling fast. Grab tickets for our New Year's Eve party at Signature Brew in Haggerston while you can. On Dice or We Got Tickets - wegottickets.com/f/27744. Indie pop, northern soul, Motown and more, 8pm-3am.",
+          "link": "https://bsky.app/profile/hdiflondon.bsky.social/post/3n5sq5t6yss2e",
+          "buyer": false,
+          "quantity": 0,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": true,
+          "likes": 1,
           "reposts": 0
         }
       ]
@@ -103,11 +170,26 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 0,
+      "likes": 1,
       "reposts": 0
     }
   ],
   "allSignals": [
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE sold out",
+      "username": "london.gov.uk",
+      "date": "2026-12-29T13:58:03.216Z",
+      "text": "Reminder: tickets to this year’s New Year’s Eve fireworks are officially sold out.\n \nTicketmaster is the only official ticket partner for London's NYE fireworks. Be wary of anyone offering tickets through social media, even if the deal looks tempting.",
+      "link": "https://bsky.app/profile/london.gov.uk/post/3n5ssqwqay22k",
+      "buyer": false,
+      "quantity": 0,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 12,
+      "reposts": 6
+    },
     {
       "source": "Bluesky",
       "account": "keyword: NYE sold out",
@@ -121,6 +203,21 @@
       "price": "not mentioned",
       "explicit": true,
       "likes": 0,
+      "reposts": 0
+    },
+    {
+      "source": "Bluesky",
+      "account": "keyword: New Year's Eve tickets",
+      "username": "hdiflondon.bsky.social",
+      "date": "2026-12-29T13:11:34.491Z",
+      "text": "Selling fast. Grab tickets for our New Year's Eve party at Signature Brew in Haggerston while you can. On Dice or We Got Tickets - wegottickets.com/f/27744. Indie pop, northern soul, Motown and more, 8pm-3am.",
+      "link": "https://bsky.app/profile/hdiflondon.bsky.social/post/3n5sq5t6yss2e",
+      "buyer": false,
+      "quantity": 0,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 1,
       "reposts": 0
     },
     {
@@ -141,6 +238,21 @@
     {
       "source": "Bluesky",
       "account": "keyword: NYE sold out",
+      "username": "evntsplug.bsky.social",
+      "date": "2026-12-29T15:31:53.146Z",
+      "text": "ASTORIA, WE DID IT! OFFICIALLY SOLD OUT!\n\nThe countdown to 2027 just got even BIGGER! 🥂 CODE Astoria is completely SOLD OUT for NYE! Huge thanks to everyone joining us for this unforgettable celebration featuring SPINKING PEREIRA and an all-star DJ lineup. 🎶✨\n\nSee you on the dance floor! 🖤",
+      "link": "https://bsky.app/profile/evntsplug.bsky.social/post/3n5sxyr2uqc2x",
+      "buyer": false,
+      "quantity": 0,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 0,
+      "reposts": 0
+    },
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE sold out",
       "username": "afi1955.bsky.social",
       "date": "2026-12-29T09:43:07.592Z",
       "text": "We have only had chateaubriand once, last year at on Dartmoor. It was sublime helped by being cooked so well over wood in a chimney. As we’ve been a bit unwell I thought I’d get one for NYE but never expecting Ocado would deliver today as they’d be sold out. We’ll we got one! Now looking for recipe.",
@@ -150,7 +262,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 0,
+      "likes": 1,
       "reposts": 0
     }
   ]
