@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:10:59.312Z",
+  "generatedAt": "2026-12-29T09:53:08.776Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,18 +18,59 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 59,
-  "marketSignals": 2,
-  "buyerRequestSignals": 0,
+  "postsCollected": 63,
+  "marketSignals": 3,
+  "buyerRequestSignals": 1,
   "ranked": [
+    {
+      "event": "Location unclear — Event unclear",
+      "uniqueBuyerAccounts": 1,
+      "estimatedTicketRequests": 1,
+      "totalSignals": 2,
+      "signalsLast24h": 1,
+      "explicitUrgencySignals": 2,
+      "score": 2.3,
+      "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: New Year's Eve tickets",
+          "username": "grownupmagic.bsky.social",
+          "date": "2026-12-27T19:55:22.629Z",
+          "text": "Magic Kingdom one-day tickets are sold out for New Year's Eve, but Fantasy in the Sky also runs December 30 at 6:30 and 11:50 PM. One-day tickets for the 30th were $214 as of December 26. Would you pay it, yes or no? #magickingdom #disneyworld",
+          "link": "https://bsky.app/profile/grownupmagic.bsky.social/post/3n5ofs27il727",
+          "buyer": false,
+          "quantity": 0,
+          "ticketType": "unspecified",
+          "price": "$214",
+          "explicit": true,
+          "likes": 1,
+          "reposts": 0
+        },
+        {
+          "source": "Bluesky",
+          "account": "keyword: NYE sold out",
+          "username": "afi1955.bsky.social",
+          "date": "2026-12-29T09:43:07.592Z",
+          "text": "We have only had chateaubriand once, last year at on Dartmoor. It was sublime helped by being cooked so well over wood in a chimney. As we’ve been a bit unwell I thought I’d get one for NYE but never expecting Ocado would deliver today as they’d be sold out. We’ll we got one! Now looking for recipe.",
+          "link": "https://bsky.app/profile/afi1955.bsky.social/post/3n5sej3oles2n",
+          "buyer": true,
+          "quantity": 1,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": true,
+          "likes": 0,
+          "reposts": 0
+        }
+      ]
+    },
     {
       "event": "Location unclear — Halifax's",
       "uniqueBuyerAccounts": 0,
       "estimatedTicketRequests": 0,
       "totalSignals": 1,
-      "signalsLast24h": 1,
+      "signalsLast24h": 0,
       "explicitUrgencySignals": 1,
-      "score": 0.6,
+      "score": 0.3,
       "posts": [
         {
           "source": "Bluesky",
@@ -47,35 +88,25 @@
           "reposts": 0
         }
       ]
-    },
-    {
-      "event": "Location unclear — Event unclear",
-      "uniqueBuyerAccounts": 0,
-      "estimatedTicketRequests": 0,
-      "totalSignals": 1,
-      "signalsLast24h": 0,
-      "explicitUrgencySignals": 1,
-      "score": 0.5,
-      "posts": [
-        {
-          "source": "Bluesky",
-          "account": "keyword: New Year's Eve tickets",
-          "username": "grownupmagic.bsky.social",
-          "date": "2026-12-27T19:55:22.629Z",
-          "text": "Magic Kingdom one-day tickets are sold out for New Year's Eve, but Fantasy in the Sky also runs December 30 at 6:30 and 11:50 PM. One-day tickets for the 30th were $214 as of December 26. Would you pay it, yes or no? #magickingdom #disneyworld",
-          "link": "https://bsky.app/profile/grownupmagic.bsky.social/post/3n5ofs27il727",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "$214",
-          "explicit": true,
-          "likes": 1,
-          "reposts": 0
-        }
-      ]
     }
   ],
-  "buyerRows": [],
+  "buyerRows": [
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE sold out",
+      "username": "afi1955.bsky.social",
+      "date": "2026-12-29T09:43:07.592Z",
+      "text": "We have only had chateaubriand once, last year at on Dartmoor. It was sublime helped by being cooked so well over wood in a chimney. As we’ve been a bit unwell I thought I’d get one for NYE but never expecting Ocado would deliver today as they’d be sold out. We’ll we got one! Now looking for recipe.",
+      "link": "https://bsky.app/profile/afi1955.bsky.social/post/3n5sej3oles2n",
+      "buyer": true,
+      "quantity": 1,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 0,
+      "reposts": 0
+    }
+  ],
   "allSignals": [
     {
       "source": "Bluesky",
@@ -105,6 +136,21 @@
       "price": "$214",
       "explicit": true,
       "likes": 1,
+      "reposts": 0
+    },
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE sold out",
+      "username": "afi1955.bsky.social",
+      "date": "2026-12-29T09:43:07.592Z",
+      "text": "We have only had chateaubriand once, last year at on Dartmoor. It was sublime helped by being cooked so well over wood in a chimney. As we’ve been a bit unwell I thought I’d get one for NYE but never expecting Ocado would deliver today as they’d be sold out. We’ll we got one! Now looking for recipe.",
+      "link": "https://bsky.app/profile/afi1955.bsky.social/post/3n5sej3oles2n",
+      "buyer": true,
+      "quantity": 1,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 0,
       "reposts": 0
     }
   ]
