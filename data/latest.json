@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:44:14.224Z",
+  "generatedAt": "2026-12-29T23:07:52.758Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,7 +18,7 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 81,
+  "postsCollected": 91,
   "marketSignals": 6,
   "buyerRequestSignals": 1,
   "ranked": [
@@ -27,23 +27,23 @@
       "uniqueBuyerAccounts": 1,
       "estimatedTicketRequests": 1,
       "totalSignals": 3,
-      "signalsLast24h": 2,
+      "signalsLast24h": 3,
       "explicitUrgencySignals": 3,
-      "score": 2.9,
+      "score": 3.1,
       "posts": [
         {
           "source": "Bluesky",
           "account": "keyword: New Year's Eve tickets",
-          "username": "grownupmagic.bsky.social",
-          "date": "2026-12-27T19:55:22.629Z",
-          "text": "Magic Kingdom one-day tickets are sold out for New Year's Eve, but Fantasy in the Sky also runs December 30 at 6:30 and 11:50 PM. One-day tickets for the 30th were $214 as of December 26. Would you pay it, yes or no? #magickingdom #disneyworld",
-          "link": "https://bsky.app/profile/grownupmagic.bsky.social/post/3n5ofs27il727",
+          "username": "blogmickey.com",
+          "date": "2026-12-29T20:26:35.960Z",
+          "text": "Another date has sold out of 1-day tickets for Magic Kingdom, but demand is softer this year around New Year's Eve than it was last year\n\n🔗 blogmickey.com/2026/12/anot...",
+          "link": "https://bsky.app/profile/blogmickey.com/post/3n5tihpiiq22j",
           "buyer": false,
           "quantity": 0,
           "ticketType": "unspecified",
-          "price": "$214",
+          "price": "not mentioned",
           "explicit": true,
-          "likes": 1,
+          "likes": 4,
           "reposts": 0
         },
         {
@@ -73,7 +73,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 1,
+          "likes": 2,
           "reposts": 0
         }
       ]
@@ -99,8 +99,8 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 12,
-          "reposts": 6
+          "likes": 19,
+          "reposts": 8
         }
       ]
     },
@@ -170,7 +170,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 1,
+      "likes": 2,
       "reposts": 0
     }
   ],
@@ -187,8 +187,8 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 12,
-      "reposts": 6
+      "likes": 19,
+      "reposts": 8
     },
     {
       "source": "Bluesky",
@@ -208,6 +208,21 @@
     {
       "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
+      "username": "blogmickey.com",
+      "date": "2026-12-29T20:26:35.960Z",
+      "text": "Another date has sold out of 1-day tickets for Magic Kingdom, but demand is softer this year around New Year's Eve than it was last year\n\n🔗 blogmickey.com/2026/12/anot...",
+      "link": "https://bsky.app/profile/blogmickey.com/post/3n5tihpiiq22j",
+      "buyer": false,
+      "quantity": 0,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 4,
+      "reposts": 0
+    },
+    {
+      "source": "Bluesky",
+      "account": "keyword: New Year's Eve tickets",
       "username": "hdiflondon.bsky.social",
       "date": "2026-12-29T13:11:34.491Z",
       "text": "Selling fast. Grab tickets for our New Year's Eve party at Signature Brew in Haggerston while you can. On Dice or We Got Tickets - wegottickets.com/f/27744. Indie pop, northern soul, Motown and more, 8pm-3am.",
@@ -216,21 +231,6 @@
       "quantity": 0,
       "ticketType": "unspecified",
       "price": "not mentioned",
-      "explicit": true,
-      "likes": 1,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: New Year's Eve tickets",
-      "username": "grownupmagic.bsky.social",
-      "date": "2026-12-27T19:55:22.629Z",
-      "text": "Magic Kingdom one-day tickets are sold out for New Year's Eve, but Fantasy in the Sky also runs December 30 at 6:30 and 11:50 PM. One-day tickets for the 30th were $214 as of December 26. Would you pay it, yes or no? #magickingdom #disneyworld",
-      "link": "https://bsky.app/profile/grownupmagic.bsky.social/post/3n5ofs27il727",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "$214",
       "explicit": true,
       "likes": 1,
       "reposts": 0
@@ -262,7 +262,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 1,
+      "likes": 2,
       "reposts": 0
     }
   ]

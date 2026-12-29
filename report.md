@@ -1,22 +1,22 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2026-12-29T17:44:14.224Z · lookback 48h
+Generated: 2026-12-29T23:07:52.758Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 81 unique posts; 6 NYE market matches; 1 buyer-request signals.
+**Collected:** 91 unique posts; 6 NYE market matches; 1 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **2.9**
+- Score: **3.1**
 - Distinct buyer accounts: **1**
 - Estimated ticket requests: **1**
-- All matches: **3** · last 24h: **2**
+- All matches: **3** · last 24h: **3**
 
-- **Bluesky / grownupmagic.bsky.social** · market signal · unspecified · $214 · [Open post](https://bsky.app/profile/grownupmagic.bsky.social/post/3n5ofs27il727)
-  Magic Kingdom one-day tickets are sold out for New Year's Eve, but Fantasy in the Sky also runs December 30 at 6:30 and 11:50 PM. One-day tickets for the 30th were $214 as of December 26. Would you pay it, yes or no? #magickingdom #disneyworld
+- **Bluesky / blogmickey.com** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/blogmickey.com/post/3n5tihpiiq22j)
+  Another date has sold out of 1-day tickets for Magic Kingdom, but demand is softer this year around New Year's Eve than it was last year  🔗 blogmickey.com/2026/12/anot...
 - **Bluesky / evntsplug.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/evntsplug.bsky.social/post/3n5sxyr2uqc2x)
   ASTORIA, WE DID IT! OFFICIALLY SOLD OUT!  The countdown to 2027 just got even BIGGER! 🥂 CODE Astoria is completely SOLD OUT for NYE! Huge thanks to everyone joining us for this unforgettable celebration featuring SPINKING PEREIRA and an all-star DJ lineup. 🎶✨  See you on the dance floor! 🖤
 - **Bluesky / afi1955.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/afi1955.bsky.social/post/3n5sej3oles2n)
