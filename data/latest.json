@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:39:36.341Z",
+  "generatedAt": "2026-12-30T11:35:35.414Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,19 +18,34 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 99,
-  "marketSignals": 10,
-  "buyerRequestSignals": 2,
+  "postsCollected": 103,
+  "marketSignals": 11,
+  "buyerRequestSignals": 3,
   "ranked": [
     {
       "event": "Location unclear — Event unclear",
-      "uniqueBuyerAccounts": 2,
-      "estimatedTicketRequests": 2,
-      "totalSignals": 8,
+      "uniqueBuyerAccounts": 3,
+      "estimatedTicketRequests": 3,
+      "totalSignals": 9,
       "signalsLast24h": 8,
       "explicitUrgencySignals": 7,
-      "score": 7.3,
+      "score": 8.5,
       "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: NYE tickets",
+          "username": "nicoleyc17.bsky.social",
+          "date": "2026-12-30T07:51:17.750Z",
+          "text": "🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨\nThis is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉",
+          "link": "https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t",
+          "buyer": true,
+          "quantity": 1,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": false,
+          "likes": 8,
+          "reposts": 1
+        },
         {
           "source": "Bluesky",
           "account": "keyword: NYE tickets",
@@ -148,7 +163,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 2,
+          "likes": 3,
           "reposts": 0
         }
       ]
@@ -174,7 +189,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 21,
+          "likes": 25,
           "reposts": 9
         }
       ]
@@ -210,6 +225,21 @@
     {
       "source": "Bluesky",
       "account": "keyword: NYE tickets",
+      "username": "nicoleyc17.bsky.social",
+      "date": "2026-12-30T07:51:17.750Z",
+      "text": "🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨\nThis is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉",
+      "link": "https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t",
+      "buyer": true,
+      "quantity": 1,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": false,
+      "likes": 8,
+      "reposts": 1
+    },
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE tickets",
       "username": "calfurry.ca",
       "date": "2026-12-29T23:13:21.054Z",
       "text": "If you've been on the fence about buying your ticket, this would be a good time to do it!\n\nRemember: Tickets are $49.99 plus GST ($44.99 plus GST for Club Calfurry Members) and include the Taco Bar & Late Night Appies. Full details at calfurry.ca/nye",
@@ -234,11 +264,26 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 2,
+      "likes": 3,
       "reposts": 0
     }
   ],
   "allSignals": [
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE tickets",
+      "username": "nicoleyc17.bsky.social",
+      "date": "2026-12-30T07:51:17.750Z",
+      "text": "🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨\nThis is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉",
+      "link": "https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t",
+      "buyer": true,
+      "quantity": 1,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": false,
+      "likes": 8,
+      "reposts": 1
+    },
     {
       "source": "Bluesky",
       "account": "keyword: NYE tickets",
@@ -281,7 +326,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 21,
+      "likes": 25,
       "reposts": 9
     },
     {
@@ -386,7 +431,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 2,
+      "likes": 3,
       "reposts": 0
     }
   ]

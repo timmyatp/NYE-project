@@ -1,20 +1,22 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2026-12-30T03:39:36.341Z · lookback 48h
+Generated: 2026-12-30T11:35:35.414Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 99 unique posts; 10 NYE market matches; 2 buyer-request signals.
+**Collected:** 103 unique posts; 11 NYE market matches; 3 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **7.3**
-- Distinct buyer accounts: **2**
-- Estimated ticket requests: **2**
-- All matches: **8** · last 24h: **8**
+- Score: **8.5**
+- Distinct buyer accounts: **3**
+- Estimated ticket requests: **3**
+- All matches: **9** · last 24h: **8**
 
+- **Bluesky / nicoleyc17.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t)
+  🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨 This is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉
 - **Bluesky / voguetheatersf.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/voguetheatersf.bsky.social/post/3n5tuex4tic2c)
   TICKETS SELLING FAST! GET THEM NOW!  The VOGUE Theatre Presents ~ A Very Purple New Years Eve!  3rd Annual NYE Party!  PURPLE RAIN And Sign ☮️ The Times  Thursday December 31 New Years Eve! Doors Open At 9:00pm  TICKETS ON SALE! www.voguemovies.com/calendar-of-...
 - **Bluesky / calfurry.ca** · 1 ticket(s) · unspecified · $49 · [Open post](https://bsky.app/profile/calfurry.ca/post/3n5trrv3pec2d)
