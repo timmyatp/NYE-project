@@ -1,22 +1,32 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2026-12-29T23:07:52.758Z · lookback 48h
+Generated: 2026-12-30T03:39:36.341Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 91 unique posts; 6 NYE market matches; 1 buyer-request signals.
+**Collected:** 99 unique posts; 10 NYE market matches; 2 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **3.1**
-- Distinct buyer accounts: **1**
-- Estimated ticket requests: **1**
-- All matches: **3** · last 24h: **3**
+- Score: **7.3**
+- Distinct buyer accounts: **2**
+- Estimated ticket requests: **2**
+- All matches: **8** · last 24h: **8**
 
+- **Bluesky / voguetheatersf.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/voguetheatersf.bsky.social/post/3n5tuex4tic2c)
+  TICKETS SELLING FAST! GET THEM NOW!  The VOGUE Theatre Presents ~ A Very Purple New Years Eve!  3rd Annual NYE Party!  PURPLE RAIN And Sign ☮️ The Times  Thursday December 31 New Years Eve! Doors Open At 9:00pm  TICKETS ON SALE! www.voguemovies.com/calendar-of-...
+- **Bluesky / calfurry.ca** · 1 ticket(s) · unspecified · $49 · [Open post](https://bsky.app/profile/calfurry.ca/post/3n5trrv3pec2d)
+  If you've been on the fence about buying your ticket, this would be a good time to do it!  Remember: Tickets are $49.99 plus GST ($44.99 plus GST for Club Calfurry Members) and include the Taco Bar & Late Night Appies. Full details at calfurry.ca/nye
+- **Bluesky / koreawaypoint.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/koreawaypoint.bsky.social/post/3n5twouefua2e)
+  Seoul Plaza ice rink on New Year's Eve: the last session runs 23:30 to 01:00, with the countdown on screen. 1,000 won with skates and a helmet. Even if online tickets are sold out, the ticket office sells half of every session from 09:40 on the day. Bring gloves: they are required.  #Seoul
 - **Bluesky / blogmickey.com** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/blogmickey.com/post/3n5tihpiiq22j)
   Another date has sold out of 1-day tickets for Magic Kingdom, but demand is softer this year around New Year's Eve than it was last year  🔗 blogmickey.com/2026/12/anot...
+- **Bluesky / dbrim.com** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/dbrim.com/post/3n5u3kh3ehs2x)
+  I’d be all about the train if it worked but it’s sold out (and cancelled NYE). Only way would be a 6.5h bus ride to SLO THEN a 30 minute transfer window onto the surf liner, which just doesn’t work. At least tonight’s front should be pushed through but SLO to SB will be sketchy.
+- **Bluesky / savingdemocracy101.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/savingdemocracy101.bsky.social/post/3n5txqdaqe22s)
+  Canadian in CDMX. Update to my earlier post about "Canadian Beef Filet" in Condesa, Roma for sale for NYE. "SOLD OUT".  Sin lista de espera..... #CanadaRocks🇨🇦
 - **Bluesky / evntsplug.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/evntsplug.bsky.social/post/3n5sxyr2uqc2x)
   ASTORIA, WE DID IT! OFFICIALLY SOLD OUT!  The countdown to 2027 just got even BIGGER! 🥂 CODE Astoria is completely SOLD OUT for NYE! Huge thanks to everyone joining us for this unforgettable celebration featuring SPINKING PEREIRA and an all-star DJ lineup. 🎶✨  See you on the dance floor! 🖤
 - **Bluesky / afi1955.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/afi1955.bsky.social/post/3n5sej3oles2n)
@@ -41,16 +51,6 @@ Generated: 2026-12-29T23:07:52.758Z · lookback 48h
 
 - **Bluesky / hdiflondon.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/hdiflondon.bsky.social/post/3n5sq5t6yss2e)
   Selling fast. Grab tickets for our New Year's Eve party at Signature Brew in Haggerston while you can. On Dice or We Got Tickets - wegottickets.com/f/27744. Indie pop, northern soul, Motown and more, 8pm-3am.
-
-## 4. Location unclear — Halifax's
-
-- Score: **0.3**
-- Distinct buyer accounts: **0**
-- Estimated ticket requests: **0**
-- All matches: **1** · last 24h: **0**
-
-- **Bluesky / nightshadehalifax.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/nightshadehalifax.bsky.social/post/3n5p5apvchc2h)
-  NYE is this Thursday! Come ring in the New Year at Halifax's wildest and kinkiest party! The current count is over 75% sold out which means we have fewer than 50 tickets! If we sell out before Thursday there will only be limited returned tickets available at the door. www.NightshadeHalifax.com
 
 
 Full post rows and metadata are exported in data/latest.json.
