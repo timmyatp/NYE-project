@@ -1,26 +1,30 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2026-12-30T11:35:35.414Z · lookback 48h
+Generated: 2026-12-30T19:04:32.650Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 103 unique posts; 11 NYE market matches; 3 buyer-request signals.
+**Collected:** 120 unique posts; 13 NYE market matches; 4 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **8.5**
-- Distinct buyer accounts: **3**
-- Estimated ticket requests: **3**
-- All matches: **9** · last 24h: **8**
+- Score: **10.4**
+- Distinct buyer accounts: **4**
+- Estimated ticket requests: **4**
+- All matches: **11** · last 24h: **9**
 
+- **Bluesky / jordangreif.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/jordangreif.bsky.social/post/3n5vldnsxek26)
+  Dear phans looking for tickets. My friend scored NYE on COT the other night when there were 168 other requests in. DONT GIVE UP.
 - **Bluesky / nicoleyc17.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t)
   🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨 This is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉
 - **Bluesky / voguetheatersf.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/voguetheatersf.bsky.social/post/3n5tuex4tic2c)
   TICKETS SELLING FAST! GET THEM NOW!  The VOGUE Theatre Presents ~ A Very Purple New Years Eve!  3rd Annual NYE Party!  PURPLE RAIN And Sign ☮️ The Times  Thursday December 31 New Years Eve! Doors Open At 9:00pm  TICKETS ON SALE! www.voguemovies.com/calendar-of-...
 - **Bluesky / calfurry.ca** · 1 ticket(s) · unspecified · $49 · [Open post](https://bsky.app/profile/calfurry.ca/post/3n5trrv3pec2d)
   If you've been on the fence about buying your ticket, this would be a good time to do it!  Remember: Tickets are $49.99 plus GST ($44.99 plus GST for Club Calfurry Members) and include the Taco Bar & Late Night Appies. Full details at calfurry.ca/nye
+- **Bluesky / firsthandwire.com** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/firsthandwire.com/post/3n5vd7wa7vc2u)
+  Magic Kingdom one-day tickets for Dec. 30 are gone, and New Year's Eve sold out weeks ago. Plan on heavy crowds around Disney. firsthandwire.com/story/2026/1... #DisneyWorld #Orlando
 - **Bluesky / koreawaypoint.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/koreawaypoint.bsky.social/post/3n5twouefua2e)
   Seoul Plaza ice rink on New Year's Eve: the last session runs 23:30 to 01:00, with the countdown on screen. 1,000 won with skates and a helmet. Even if online tickets are sold out, the ticket office sells half of every session from 09:40 on the day. Bring gloves: they are required.  #Seoul
 - **Bluesky / blogmickey.com** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/blogmickey.com/post/3n5tihpiiq22j)
@@ -36,20 +40,20 @@ Generated: 2026-12-30T11:35:35.414Z · lookback 48h
 
 ## 2. London — Event unclear
 
-- Score: **0.6**
+- Score: **0.3**
 - Distinct buyer accounts: **0**
 - Estimated ticket requests: **0**
-- All matches: **1** · last 24h: **1**
+- All matches: **1** · last 24h: **0**
 
 - **Bluesky / london.gov.uk** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/london.gov.uk/post/3n5ssqwqay22k)
   Reminder: tickets to this year’s New Year’s Eve fireworks are officially sold out.   Ticketmaster is the only official ticket partner for London's NYE fireworks. Be wary of anyone offering tickets through social media, even if the deal looks tempting.
 
 ## 3. Location unclear — Signature Brew
 
-- Score: **0.6**
+- Score: **0.3**
 - Distinct buyer accounts: **0**
 - Estimated ticket requests: **0**
-- All matches: **1** · last 24h: **1**
+- All matches: **1** · last 24h: **0**
 
 - **Bluesky / hdiflondon.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/hdiflondon.bsky.social/post/3n5sq5t6yss2e)
   Selling fast. Grab tickets for our New Year's Eve party at Signature Brew in Haggerston while you can. On Dice or We Got Tickets - wegottickets.com/f/27744. Indie pop, northern soul, Motown and more, 8pm-3am.
