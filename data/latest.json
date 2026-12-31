@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:04:32.650Z",
+  "generatedAt": "2026-12-31T00:35:56.183Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,7 +18,7 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 120,
+  "postsCollected": 119,
   "marketSignals": 13,
   "buyerRequestSignals": 4,
   "ranked": [
@@ -27,9 +27,9 @@
       "uniqueBuyerAccounts": 4,
       "estimatedTicketRequests": 4,
       "totalSignals": 11,
-      "signalsLast24h": 9,
+      "signalsLast24h": 6,
       "explicitUrgencySignals": 8,
-      "score": 10.4,
+      "score": 9.3,
       "posts": [
         {
           "source": "Bluesky",
@@ -58,7 +58,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": false,
-          "likes": 10,
+          "likes": 11,
           "reposts": 1
         },
         {
@@ -219,8 +219,8 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 25,
-          "reposts": 9
+          "likes": 27,
+          "reposts": 10
         }
       ]
     },
@@ -279,7 +279,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 10,
+      "likes": 11,
       "reposts": 1
     },
     {
@@ -341,7 +341,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 10,
+      "likes": 11,
       "reposts": 1
     },
     {
@@ -386,8 +386,8 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 25,
-      "reposts": 9
+      "likes": 27,
+      "reposts": 10
     },
     {
       "source": "Bluesky",
