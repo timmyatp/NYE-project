@@ -1,28 +1,28 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2027-01-01T02:29:14.895Z · lookback 48h
+Generated: 2027-01-01T10:07:32.749Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 197 unique posts; 18 NYE market matches; 4 buyer-request signals.
+**Collected:** 205 unique posts; 18 NYE market matches; 4 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **7.8**
+- Score: **7.5**
 - Distinct buyer accounts: **3**
 - Estimated ticket requests: **3**
-- All matches: **10** · last 24h: **6**
+- All matches: **10** · last 24h: **5**
 
+- **Bluesky / actualbug.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/actualbug.bsky.social/post/3n5zfi6kdwk2q)
+  -mentally worth it NOW when i’m sick and going to bed before midnight on NYE after selling my tickets to the furry rave i never miss 😭😭😭 if it’s not over a thousand dollars don’t schedule me for that shit again
 - **Bluesky / eggandbacon.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/eggandbacon.bsky.social/post/3n5yattgjj22u)
   Have bought tickets for two events tonight, as well as the train ticket I'll need to get from one to the other. Timings now confirmed - everything's in place for a busy NYE!   Bit cold out though innit...
 - **Bluesky / yourfavecryptid.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/yourfavecryptid.bsky.social/post/3n5wmr7kers2h)
   had tickets to an event on nye that got cancelled and somehow by the grace of god landed a ticket to a previously sold out drag/burlesque show. might also have plans for earlier in the evening. i literally haven’t had new years plans for over 10 years, since i was a teenager
 - **Bluesky / jordangreif.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/jordangreif.bsky.social/post/3n5vldnsxek26)
   Dear phans looking for tickets. My friend scored NYE on COT the other night when there were 168 other requests in. DONT GIVE UP.
-- **Bluesky / nicoleyc17.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t)
-  🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨 This is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉
 - **Bluesky / firsthandwire.com** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/firsthandwire.com/post/3n5vd7wa7vc2u)
   Magic Kingdom one-day tickets for Dec. 30 are gone, and New Year's Eve sold out weeks ago. Plan on heavy crowds around Disney. firsthandwire.com/story/2026/1... #DisneyWorld #Orlando
 - **Bluesky / normative.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/normative.bsky.social/post/3n5yo5ja73s2r)

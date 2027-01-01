@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:29:14.895Z",
+  "generatedAt": "2027-01-01T10:07:32.749Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,7 +18,7 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 197,
+  "postsCollected": 205,
   "marketSignals": 18,
   "buyerRequestSignals": 4,
   "ranked": [
@@ -27,10 +27,25 @@
       "uniqueBuyerAccounts": 3,
       "estimatedTicketRequests": 3,
       "totalSignals": 10,
-      "signalsLast24h": 6,
+      "signalsLast24h": 5,
       "explicitUrgencySignals": 7,
-      "score": 7.8,
+      "score": 7.5,
       "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: NYE tickets",
+          "username": "actualbug.bsky.social",
+          "date": "2027-01-01T04:49:08.945Z",
+          "text": "-mentally worth it NOW when i’m sick and going to bed before midnight on NYE after selling my tickets to the furry rave i never miss 😭😭😭 if it’s not over a thousand dollars don’t schedule me for that shit again",
+          "link": "https://bsky.app/profile/actualbug.bsky.social/post/3n5zfi6kdwk2q",
+          "buyer": true,
+          "quantity": 1,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": false,
+          "likes": 1,
+          "reposts": 0
+        },
         {
           "source": "Bluesky",
           "account": "keyword: NYE tickets",
@@ -78,21 +93,6 @@
         },
         {
           "source": "Bluesky",
-          "account": "keyword: NYE tickets",
-          "username": "nicoleyc17.bsky.social",
-          "date": "2026-12-30T07:51:17.750Z",
-          "text": "🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨\nThis is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉",
-          "link": "https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t",
-          "buyer": true,
-          "quantity": 1,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": false,
-          "likes": 11,
-          "reposts": 1
-        },
-        {
-          "source": "Bluesky",
           "account": "keyword: New Year's Eve tickets",
           "username": "firsthandwire.com",
           "date": "2026-12-30T13:58:05.361Z",
@@ -118,8 +118,8 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 121,
-          "reposts": 12
+          "likes": 139,
+          "reposts": 15
         },
         {
           "source": "Bluesky",
@@ -290,7 +290,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": false,
-          "likes": 15,
+          "likes": 18,
           "reposts": 2
         }
       ]
@@ -342,13 +342,28 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 2,
+          "likes": 4,
           "reposts": 0
         }
       ]
     }
   ],
   "buyerRows": [
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE tickets",
+      "username": "actualbug.bsky.social",
+      "date": "2027-01-01T04:49:08.945Z",
+      "text": "-mentally worth it NOW when i’m sick and going to bed before midnight on NYE after selling my tickets to the furry rave i never miss 😭😭😭 if it’s not over a thousand dollars don’t schedule me for that shit again",
+      "link": "https://bsky.app/profile/actualbug.bsky.social/post/3n5zfi6kdwk2q",
+      "buyer": true,
+      "quantity": 1,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": false,
+      "likes": 1,
+      "reposts": 0
+    },
     {
       "source": "Bluesky",
       "account": "keyword: NYE tickets",
@@ -381,21 +396,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: NYE tickets",
-      "username": "nicoleyc17.bsky.social",
-      "date": "2026-12-30T07:51:17.750Z",
-      "text": "🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨\nThis is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉",
-      "link": "https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 11,
-      "reposts": 1
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
       "username": "alondoninheritance.bsky.social",
       "date": "2026-12-31T12:40:20.546Z",
@@ -406,11 +406,26 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 15,
+      "likes": 18,
       "reposts": 2
     }
   ],
   "allSignals": [
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE tickets",
+      "username": "actualbug.bsky.social",
+      "date": "2027-01-01T04:49:08.945Z",
+      "text": "-mentally worth it NOW when i’m sick and going to bed before midnight on NYE after selling my tickets to the furry rave i never miss 😭😭😭 if it’s not over a thousand dollars don’t schedule me for that shit again",
+      "link": "https://bsky.app/profile/actualbug.bsky.social/post/3n5zfi6kdwk2q",
+      "buyer": true,
+      "quantity": 1,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": false,
+      "likes": 1,
+      "reposts": 0
+    },
     {
       "source": "Bluesky",
       "account": "keyword: NYE tickets",
@@ -533,21 +548,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: NYE tickets",
-      "username": "nicoleyc17.bsky.social",
-      "date": "2026-12-30T07:51:17.750Z",
-      "text": "🌻one more day of work to go…Urgh I’m over people today & that’s saying something from me,some days I just want to say what I’m really thinking🤨\nThis is then my plan for tomorrow night because I’m tired & have done all the fun & dumb #NYE things & don’t need to wake up feeling like crap on Friday😊🍸🎉",
-      "link": "https://bsky.app/profile/nicoleyc17.bsky.social/post/3n5uoq25h4c2t",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 11,
-      "reposts": 1
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
       "username": "alondoninheritance.bsky.social",
       "date": "2026-12-31T12:40:20.546Z",
@@ -558,7 +558,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 15,
+      "likes": 18,
       "reposts": 2
     },
     {
@@ -603,8 +603,8 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 121,
-      "reposts": 12
+      "likes": 139,
+      "reposts": 15
     },
     {
       "source": "Bluesky",
@@ -648,7 +648,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 2,
+      "likes": 4,
       "reposts": 0
     },
     {
