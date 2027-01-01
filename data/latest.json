@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:07:32.749Z",
+  "generatedAt": "2027-01-01T18:26:26.006Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,18 +18,18 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 205,
-  "marketSignals": 18,
-  "buyerRequestSignals": 4,
+  "postsCollected": 189,
+  "marketSignals": 16,
+  "buyerRequestSignals": 3,
   "ranked": [
     {
       "event": "Location unclear — Event unclear",
-      "uniqueBuyerAccounts": 3,
-      "estimatedTicketRequests": 3,
-      "totalSignals": 10,
-      "signalsLast24h": 5,
-      "explicitUrgencySignals": 7,
-      "score": 7.5,
+      "uniqueBuyerAccounts": 2,
+      "estimatedTicketRequests": 2,
+      "totalSignals": 8,
+      "signalsLast24h": 4,
+      "explicitUrgencySignals": 6,
+      "score": 5.6,
       "posts": [
         {
           "source": "Bluesky",
@@ -78,36 +78,6 @@
         },
         {
           "source": "Bluesky",
-          "account": "keyword: looking for NYE tickets",
-          "username": "jordangreif.bsky.social",
-          "date": "2026-12-30T16:23:20.687Z",
-          "text": "Dear phans looking for tickets.\nMy friend scored NYE on COT the other night when there were 168 other requests in.\nDONT GIVE UP.",
-          "link": "https://bsky.app/profile/jordangreif.bsky.social/post/3n5vldnsxek26",
-          "buyer": true,
-          "quantity": 1,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": false,
-          "likes": 1,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: New Year's Eve tickets",
-          "username": "firsthandwire.com",
-          "date": "2026-12-30T13:58:05.361Z",
-          "text": "Magic Kingdom one-day tickets for Dec. 30 are gone, and New Year's Eve sold out weeks ago. Plan on heavy crowds around Disney. firsthandwire.com/story/2026/1... #DisneyWorld #Orlando",
-          "link": "https://bsky.app/profile/firsthandwire.com/post/3n5vd7wa7vc2u",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": true,
-          "likes": 0,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
           "account": "keyword: NYE sold out",
           "username": "normative.bsky.social",
           "date": "2026-12-31T21:51:34.992Z",
@@ -118,8 +88,8 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 139,
-          "reposts": 15
+          "likes": 144,
+          "reposts": 17
         },
         {
           "source": "Bluesky",
@@ -188,9 +158,9 @@
       "uniqueBuyerAccounts": 0,
       "estimatedTicketRequests": 0,
       "totalSignals": 4,
-      "signalsLast24h": 4,
+      "signalsLast24h": 2,
       "explicitUrgencySignals": 4,
-      "score": 3.2,
+      "score": 2.5,
       "posts": [
         {
           "source": "Bluesky",
@@ -259,9 +229,9 @@
       "uniqueBuyerAccounts": 1,
       "estimatedTicketRequests": 1,
       "totalSignals": 2,
-      "signalsLast24h": 2,
+      "signalsLast24h": 1,
       "explicitUrgencySignals": 1,
-      "score": 2.2,
+      "score": 1.9,
       "posts": [
         {
           "source": "Bluesky",
@@ -290,7 +260,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": false,
-          "likes": 18,
+          "likes": 20,
           "reposts": 2
         }
       ]
@@ -326,9 +296,9 @@
       "uniqueBuyerAccounts": 0,
       "estimatedTicketRequests": 0,
       "totalSignals": 1,
-      "signalsLast24h": 1,
+      "signalsLast24h": 0,
       "explicitUrgencySignals": 1,
-      "score": 0.6,
+      "score": 0.3,
       "posts": [
         {
           "source": "Bluesky",
@@ -342,7 +312,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 4,
+          "likes": 5,
           "reposts": 0
         }
       ]
@@ -381,21 +351,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: looking for NYE tickets",
-      "username": "jordangreif.bsky.social",
-      "date": "2026-12-30T16:23:20.687Z",
-      "text": "Dear phans looking for tickets.\nMy friend scored NYE on COT the other night when there were 168 other requests in.\nDONT GIVE UP.",
-      "link": "https://bsky.app/profile/jordangreif.bsky.social/post/3n5vldnsxek26",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 1,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
       "username": "alondoninheritance.bsky.social",
       "date": "2026-12-31T12:40:20.546Z",
@@ -406,7 +361,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 18,
+      "likes": 20,
       "reposts": 2
     }
   ],
@@ -533,21 +488,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: looking for NYE tickets",
-      "username": "jordangreif.bsky.social",
-      "date": "2026-12-30T16:23:20.687Z",
-      "text": "Dear phans looking for tickets.\nMy friend scored NYE on COT the other night when there were 168 other requests in.\nDONT GIVE UP.",
-      "link": "https://bsky.app/profile/jordangreif.bsky.social/post/3n5vldnsxek26",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 1,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
       "username": "alondoninheritance.bsky.social",
       "date": "2026-12-31T12:40:20.546Z",
@@ -558,23 +498,8 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 18,
+      "likes": 20,
       "reposts": 2
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: New Year's Eve tickets",
-      "username": "firsthandwire.com",
-      "date": "2026-12-30T13:58:05.361Z",
-      "text": "Magic Kingdom one-day tickets for Dec. 30 are gone, and New Year's Eve sold out weeks ago. Plan on heavy crowds around Disney. firsthandwire.com/story/2026/1... #DisneyWorld #Orlando",
-      "link": "https://bsky.app/profile/firsthandwire.com/post/3n5vd7wa7vc2u",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": true,
-      "likes": 0,
-      "reposts": 0
     },
     {
       "source": "Bluesky",
@@ -603,8 +528,8 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 139,
-      "reposts": 15
+      "likes": 144,
+      "reposts": 17
     },
     {
       "source": "Bluesky",
@@ -648,7 +573,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 4,
+      "likes": 5,
       "reposts": 0
     },
     {

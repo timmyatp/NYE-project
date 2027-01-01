@@ -1,19 +1,19 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2027-01-01T10:07:32.749Z · lookback 48h
+Generated: 2027-01-01T18:26:26.006Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 205 unique posts; 18 NYE market matches; 4 buyer-request signals.
+**Collected:** 189 unique posts; 16 NYE market matches; 3 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **7.5**
-- Distinct buyer accounts: **3**
-- Estimated ticket requests: **3**
-- All matches: **10** · last 24h: **5**
+- Score: **5.6**
+- Distinct buyer accounts: **2**
+- Estimated ticket requests: **2**
+- All matches: **8** · last 24h: **4**
 
 - **Bluesky / actualbug.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/actualbug.bsky.social/post/3n5zfi6kdwk2q)
   -mentally worth it NOW when i’m sick and going to bed before midnight on NYE after selling my tickets to the furry rave i never miss 😭😭😭 if it’s not over a thousand dollars don’t schedule me for that shit again
@@ -21,10 +21,6 @@ Generated: 2027-01-01T10:07:32.749Z · lookback 48h
   Have bought tickets for two events tonight, as well as the train ticket I'll need to get from one to the other. Timings now confirmed - everything's in place for a busy NYE!   Bit cold out though innit...
 - **Bluesky / yourfavecryptid.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/yourfavecryptid.bsky.social/post/3n5wmr7kers2h)
   had tickets to an event on nye that got cancelled and somehow by the grace of god landed a ticket to a previously sold out drag/burlesque show. might also have plans for earlier in the evening. i literally haven’t had new years plans for over 10 years, since i was a teenager
-- **Bluesky / jordangreif.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/jordangreif.bsky.social/post/3n5vldnsxek26)
-  Dear phans looking for tickets. My friend scored NYE on COT the other night when there were 168 other requests in. DONT GIVE UP.
-- **Bluesky / firsthandwire.com** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/firsthandwire.com/post/3n5vd7wa7vc2u)
-  Magic Kingdom one-day tickets for Dec. 30 are gone, and New Year's Eve sold out weeks ago. Plan on heavy crowds around Disney. firsthandwire.com/story/2026/1... #DisneyWorld #Orlando
 - **Bluesky / normative.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/normative.bsky.social/post/3n5yo5ja73s2r)
   So apparently the old Spanish NYE tradition of eating 12 grapes at midnight, which I’ve been doing since I was a kid, has turned into some kind of TikTok fad and now all the nearby grocery stores are sold out of grapes. <grumpily shakes fist>
 - **Bluesky / lynzotheheartthrob.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/lynzotheheartthrob.bsky.social/post/3n5yfpevzts2g)
@@ -38,10 +34,10 @@ Generated: 2027-01-01T10:07:32.749Z · lookback 48h
 
 ## 2. NYC — Don Rique TONIGHT
 
-- Score: **3.2**
+- Score: **2.5**
 - Distinct buyer accounts: **0**
 - Estimated ticket requests: **0**
-- All matches: **4** · last 24h: **4**
+- All matches: **4** · last 24h: **2**
 
 - **Bluesky / nyceventsguide.bsky.social** · market signal · unspecified · $16 · [Open post](https://bsky.app/profile/nyceventsguide.bsky.social/post/3n5yn273hix2i)
   NYE checklist: fit ✅ the girls ✅ champagne ✅ tickets… 👀 Reggaeton Brooklyn at Don Rique TONIGHT, 10PM–8AM 🍾🔥 Last tickets in bio, groups from $16/person 🎟 #NYENYC #NewYearsEveNYC #BrooklynNYE #ReggaetonNYC #NYCNightlife
@@ -54,10 +50,10 @@ Generated: 2027-01-01T10:07:32.749Z · lookback 48h
 
 ## 3. London — Event unclear
 
-- Score: **2.2**
+- Score: **1.9**
 - Distinct buyer accounts: **1**
 - Estimated ticket requests: **1**
-- All matches: **2** · last 24h: **2**
+- All matches: **2** · last 24h: **1**
 
 - **Bluesky / ldn-pressoffice.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/ldn-pressoffice.bsky.social/post/3n5yesmmzok2p)
   Tonight, millions around the world will tune in to watch London's world-famous #NYE fireworks display! Tickets are sold out, but you can still enjoy the show live from home or at one of the capital's fantastic bars, restaurants, pubs and clubs
@@ -76,10 +72,10 @@ Generated: 2027-01-01T10:07:32.749Z · lookback 48h
 
 ## 5. Location unclear — Mt. Gambier Motor Motel
 
-- Score: **0.6**
+- Score: **0.3**
 - Distinct buyer accounts: **0**
 - Estimated ticket requests: **0**
-- All matches: **1** · last 24h: **1**
+- All matches: **1** · last 24h: **0**
 
 - **Bluesky / afi1955.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/afi1955.bsky.social/post/3n5ybxwudmk2s)
   NYE 1987. Was driving from Adelaide to Melbourne & stayed at Mt. Gambier Motor Motel about halfway. Motel had a sold out fancy dress dinner/party but said they'd squeeze us in. Had  a ball. The help yourself seafood was out of this world! Anyway I had to see this in FB memories today so you do too!
