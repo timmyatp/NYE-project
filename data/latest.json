@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:49:30.501Z",
+  "generatedAt": "2027-01-01T02:29:14.895Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,18 +18,18 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 190,
-  "marketSignals": 21,
-  "buyerRequestSignals": 5,
+  "postsCollected": 197,
+  "marketSignals": 18,
+  "buyerRequestSignals": 4,
   "ranked": [
     {
       "event": "Location unclear — Event unclear",
-      "uniqueBuyerAccounts": 4,
-      "estimatedTicketRequests": 4,
-      "totalSignals": 14,
+      "uniqueBuyerAccounts": 3,
+      "estimatedTicketRequests": 3,
+      "totalSignals": 10,
       "signalsLast24h": 6,
-      "explicitUrgencySignals": 10,
-      "score": 10,
+      "explicitUrgencySignals": 7,
+      "score": 7.8,
       "posts": [
         {
           "source": "Bluesky",
@@ -93,36 +93,6 @@
         },
         {
           "source": "Bluesky",
-          "account": "keyword: NYE tickets",
-          "username": "voguetheatersf.bsky.social",
-          "date": "2026-12-29T23:59:48.197Z",
-          "text": "TICKETS SELLING FAST!\nGET THEM NOW!\n\nThe VOGUE Theatre Presents ~\nA Very Purple New Years Eve!\n\n3rd Annual NYE Party!\n\nPURPLE RAIN And Sign ☮️ The Times\n\nThursday December 31 New Years Eve!\nDoors Open At 9:00pm\n\nTICKETS ON SALE!\nwww.voguemovies.com/calendar-of-...",
-          "link": "https://bsky.app/profile/voguetheatersf.bsky.social/post/3n5tuex4tic2c",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": true,
-          "likes": 0,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: NYE tickets",
-          "username": "calfurry.ca",
-          "date": "2026-12-29T23:13:21.054Z",
-          "text": "If you've been on the fence about buying your ticket, this would be a good time to do it!\n\nRemember: Tickets are $49.99 plus GST ($44.99 plus GST for Club Calfurry Members) and include the Taco Bar & Late Night Appies. Full details at calfurry.ca/nye",
-          "link": "https://bsky.app/profile/calfurry.ca/post/3n5trrv3pec2d",
-          "buyer": true,
-          "quantity": 1,
-          "ticketType": "unspecified",
-          "price": "$49",
-          "explicit": false,
-          "likes": 2,
-          "reposts": 2
-        },
-        {
-          "source": "Bluesky",
           "account": "keyword: New Year's Eve tickets",
           "username": "firsthandwire.com",
           "date": "2026-12-30T13:58:05.361Z",
@@ -138,18 +108,18 @@
         },
         {
           "source": "Bluesky",
-          "account": "keyword: New Year's Eve tickets",
-          "username": "koreawaypoint.bsky.social",
-          "date": "2026-12-30T00:41:07.000Z",
-          "text": "Seoul Plaza ice rink on New Year's Eve: the last session runs 23:30 to 01:00, with the countdown on screen. 1,000 won with skates and a helmet. Even if online tickets are sold out, the ticket office sells half of every session from 09:40 on the day. Bring gloves: they are required.\n\n#Seoul",
-          "link": "https://bsky.app/profile/koreawaypoint.bsky.social/post/3n5twouefua2e",
+          "account": "keyword: NYE sold out",
+          "username": "normative.bsky.social",
+          "date": "2026-12-31T21:51:34.992Z",
+          "text": "So apparently the old Spanish NYE tradition of eating 12 grapes at midnight, which I’ve been doing since I was a kid, has turned into some kind of TikTok fad and now all the nearby grocery stores are sold out of grapes. <grumpily shakes fist>",
+          "link": "https://bsky.app/profile/normative.bsky.social/post/3n5yo5ja73s2r",
           "buyer": false,
           "quantity": 0,
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 0,
-          "reposts": 0
+          "likes": 121,
+          "reposts": 12
         },
         {
           "source": "Bluesky",
@@ -163,7 +133,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 5,
+          "likes": 7,
           "reposts": 0
         },
         {
@@ -203,36 +173,6 @@
           "date": "2026-12-31T02:50:36.740Z",
           "text": "Tis the season for black eye peas and grapes to be sold out #mexicanaaqui #nye",
           "link": "https://bsky.app/profile/mutetorres.bsky.social/post/3n5wofce5es2g",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": true,
-          "likes": 0,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: NYE sold out",
-          "username": "dbrim.com",
-          "date": "2026-12-30T02:08:08.900Z",
-          "text": "I’d be all about the train if it worked but it’s sold out (and cancelled NYE). Only way would be a 6.5h bus ride to SLO THEN a 30 minute transfer window onto the surf liner, which just doesn’t work. At least tonight’s front should be pushed through but SLO to SB will be sketchy.",
-          "link": "https://bsky.app/profile/dbrim.com/post/3n5u3kh3ehs2x",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": true,
-          "likes": 1,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: NYE sold out",
-          "username": "savingdemocracy101.bsky.social",
-          "date": "2026-12-30T00:59:51.240Z",
-          "text": "Canadian in CDMX. Update to my earlier post about \"Canadian Beef Filet\" in Condesa, Roma for sale for NYE. \"SOLD OUT\". \nSin lista de espera..... #CanadaRocks🇨🇦",
-          "link": "https://bsky.app/profile/savingdemocracy101.bsky.social/post/3n5txqdaqe22s",
           "buyer": false,
           "quantity": 0,
           "ticketType": "unspecified",
@@ -350,8 +290,34 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": false,
-          "likes": 13,
+          "likes": 15,
           "reposts": 2
+        }
+      ]
+    },
+    {
+      "event": "Location unclear — MSG",
+      "uniqueBuyerAccounts": 0,
+      "estimatedTicketRequests": 0,
+      "totalSignals": 1,
+      "signalsLast24h": 1,
+      "explicitUrgencySignals": 1,
+      "score": 0.6,
+      "posts": [
+        {
+          "source": "Bluesky",
+          "account": "keyword: NYE sold out",
+          "username": "festgirl.bsky.social",
+          "date": "2027-01-01T01:58:28.045Z",
+          "text": "One more comment on the shirt: Only Trey can pull this off tbh. You have to be playing before a sold out crowd at MSG on NYE. Chef’s kiss.",
+          "link": "https://bsky.app/profile/festgirl.bsky.social/post/3n5z3wy2q5c2n",
+          "buyer": false,
+          "quantity": 0,
+          "ticketType": "unspecified",
+          "price": "not mentioned",
+          "explicit": true,
+          "likes": 0,
+          "reposts": 0
         }
       ]
     },
@@ -376,7 +342,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 1,
+          "likes": 2,
           "reposts": 0
         }
       ]
@@ -430,21 +396,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: NYE tickets",
-      "username": "calfurry.ca",
-      "date": "2026-12-29T23:13:21.054Z",
-      "text": "If you've been on the fence about buying your ticket, this would be a good time to do it!\n\nRemember: Tickets are $49.99 plus GST ($44.99 plus GST for Club Calfurry Members) and include the Taco Bar & Late Night Appies. Full details at calfurry.ca/nye",
-      "link": "https://bsky.app/profile/calfurry.ca/post/3n5trrv3pec2d",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "$49",
-      "explicit": false,
-      "likes": 2,
-      "reposts": 2
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
       "username": "alondoninheritance.bsky.social",
       "date": "2026-12-31T12:40:20.546Z",
@@ -455,7 +406,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 13,
+      "likes": 15,
       "reposts": 2
     }
   ],
@@ -597,36 +548,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: NYE tickets",
-      "username": "voguetheatersf.bsky.social",
-      "date": "2026-12-29T23:59:48.197Z",
-      "text": "TICKETS SELLING FAST!\nGET THEM NOW!\n\nThe VOGUE Theatre Presents ~\nA Very Purple New Years Eve!\n\n3rd Annual NYE Party!\n\nPURPLE RAIN And Sign ☮️ The Times\n\nThursday December 31 New Years Eve!\nDoors Open At 9:00pm\n\nTICKETS ON SALE!\nwww.voguemovies.com/calendar-of-...",
-      "link": "https://bsky.app/profile/voguetheatersf.bsky.social/post/3n5tuex4tic2c",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": true,
-      "likes": 0,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: NYE tickets",
-      "username": "calfurry.ca",
-      "date": "2026-12-29T23:13:21.054Z",
-      "text": "If you've been on the fence about buying your ticket, this would be a good time to do it!\n\nRemember: Tickets are $49.99 plus GST ($44.99 plus GST for Club Calfurry Members) and include the Taco Bar & Late Night Appies. Full details at calfurry.ca/nye",
-      "link": "https://bsky.app/profile/calfurry.ca/post/3n5trrv3pec2d",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "$49",
-      "explicit": false,
-      "likes": 2,
-      "reposts": 2
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
       "username": "alondoninheritance.bsky.social",
       "date": "2026-12-31T12:40:20.546Z",
@@ -637,7 +558,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 13,
+      "likes": 15,
       "reposts": 2
     },
     {
@@ -657,11 +578,11 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: New Year's Eve tickets",
-      "username": "koreawaypoint.bsky.social",
-      "date": "2026-12-30T00:41:07.000Z",
-      "text": "Seoul Plaza ice rink on New Year's Eve: the last session runs 23:30 to 01:00, with the countdown on screen. 1,000 won with skates and a helmet. Even if online tickets are sold out, the ticket office sells half of every session from 09:40 on the day. Bring gloves: they are required.\n\n#Seoul",
-      "link": "https://bsky.app/profile/koreawaypoint.bsky.social/post/3n5twouefua2e",
+      "account": "keyword: NYE sold out",
+      "username": "festgirl.bsky.social",
+      "date": "2027-01-01T01:58:28.045Z",
+      "text": "One more comment on the shirt: Only Trey can pull this off tbh. You have to be playing before a sold out crowd at MSG on NYE. Chef’s kiss.",
+      "link": "https://bsky.app/profile/festgirl.bsky.social/post/3n5z3wy2q5c2n",
       "buyer": false,
       "quantity": 0,
       "ticketType": "unspecified",
@@ -669,6 +590,21 @@
       "explicit": true,
       "likes": 0,
       "reposts": 0
+    },
+    {
+      "source": "Bluesky",
+      "account": "keyword: NYE sold out",
+      "username": "normative.bsky.social",
+      "date": "2026-12-31T21:51:34.992Z",
+      "text": "So apparently the old Spanish NYE tradition of eating 12 grapes at midnight, which I’ve been doing since I was a kid, has turned into some kind of TikTok fad and now all the nearby grocery stores are sold out of grapes. <grumpily shakes fist>",
+      "link": "https://bsky.app/profile/normative.bsky.social/post/3n5yo5ja73s2r",
+      "buyer": false,
+      "quantity": 0,
+      "ticketType": "unspecified",
+      "price": "not mentioned",
+      "explicit": true,
+      "likes": 121,
+      "reposts": 12
     },
     {
       "source": "Bluesky",
@@ -682,7 +618,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 5,
+      "likes": 7,
       "reposts": 0
     },
     {
@@ -712,7 +648,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 1,
+      "likes": 2,
       "reposts": 0
     },
     {
@@ -737,36 +673,6 @@
       "date": "2026-12-31T02:50:36.740Z",
       "text": "Tis the season for black eye peas and grapes to be sold out #mexicanaaqui #nye",
       "link": "https://bsky.app/profile/mutetorres.bsky.social/post/3n5wofce5es2g",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": true,
-      "likes": 0,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: NYE sold out",
-      "username": "dbrim.com",
-      "date": "2026-12-30T02:08:08.900Z",
-      "text": "I’d be all about the train if it worked but it’s sold out (and cancelled NYE). Only way would be a 6.5h bus ride to SLO THEN a 30 minute transfer window onto the surf liner, which just doesn’t work. At least tonight’s front should be pushed through but SLO to SB will be sketchy.",
-      "link": "https://bsky.app/profile/dbrim.com/post/3n5u3kh3ehs2x",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": true,
-      "likes": 1,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: NYE sold out",
-      "username": "savingdemocracy101.bsky.social",
-      "date": "2026-12-30T00:59:51.240Z",
-      "text": "Canadian in CDMX. Update to my earlier post about \"Canadian Beef Filet\" in Condesa, Roma for sale for NYE. \"SOLD OUT\". \nSin lista de espera..... #CanadaRocks🇨🇦",
-      "link": "https://bsky.app/profile/savingdemocracy101.bsky.social/post/3n5txqdaqe22s",
       "buyer": false,
       "quantity": 0,
       "ticketType": "unspecified",
