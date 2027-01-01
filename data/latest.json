@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:26:26.006Z",
+  "generatedAt": "2027-01-01T23:58:44.599Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,7 +18,7 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 189,
+  "postsCollected": 178,
   "marketSignals": 16,
   "buyerRequestSignals": 3,
   "ranked": [
@@ -27,9 +27,9 @@
       "uniqueBuyerAccounts": 2,
       "estimatedTicketRequests": 2,
       "totalSignals": 8,
-      "signalsLast24h": 4,
+      "signalsLast24h": 1,
       "explicitUrgencySignals": 6,
-      "score": 5.6,
+      "score": 4.6,
       "posts": [
         {
           "source": "Bluesky",
@@ -88,7 +88,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 144,
+          "likes": 146,
           "reposts": 17
         },
         {
@@ -158,9 +158,9 @@
       "uniqueBuyerAccounts": 0,
       "estimatedTicketRequests": 0,
       "totalSignals": 4,
-      "signalsLast24h": 2,
+      "signalsLast24h": 0,
       "explicitUrgencySignals": 4,
-      "score": 2.5,
+      "score": 1.8,
       "posts": [
         {
           "source": "Bluesky",
@@ -229,9 +229,9 @@
       "uniqueBuyerAccounts": 1,
       "estimatedTicketRequests": 1,
       "totalSignals": 2,
-      "signalsLast24h": 1,
+      "signalsLast24h": 0,
       "explicitUrgencySignals": 1,
-      "score": 1.9,
+      "score": 1.5,
       "posts": [
         {
           "source": "Bluesky",
@@ -528,7 +528,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 144,
+      "likes": 146,
       "reposts": 17
     },
     {

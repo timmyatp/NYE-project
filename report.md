@@ -1,19 +1,19 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2027-01-01T18:26:26.006Z · lookback 48h
+Generated: 2027-01-01T23:58:44.599Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 189 unique posts; 16 NYE market matches; 3 buyer-request signals.
+**Collected:** 178 unique posts; 16 NYE market matches; 3 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **5.6**
+- Score: **4.6**
 - Distinct buyer accounts: **2**
 - Estimated ticket requests: **2**
-- All matches: **8** · last 24h: **4**
+- All matches: **8** · last 24h: **1**
 
 - **Bluesky / actualbug.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/actualbug.bsky.social/post/3n5zfi6kdwk2q)
   -mentally worth it NOW when i’m sick and going to bed before midnight on NYE after selling my tickets to the furry rave i never miss 😭😭😭 if it’s not over a thousand dollars don’t schedule me for that shit again
@@ -34,10 +34,10 @@ Generated: 2027-01-01T18:26:26.006Z · lookback 48h
 
 ## 2. NYC — Don Rique TONIGHT
 
-- Score: **2.5**
+- Score: **1.8**
 - Distinct buyer accounts: **0**
 - Estimated ticket requests: **0**
-- All matches: **4** · last 24h: **2**
+- All matches: **4** · last 24h: **0**
 
 - **Bluesky / nyceventsguide.bsky.social** · market signal · unspecified · $16 · [Open post](https://bsky.app/profile/nyceventsguide.bsky.social/post/3n5yn273hix2i)
   NYE checklist: fit ✅ the girls ✅ champagne ✅ tickets… 👀 Reggaeton Brooklyn at Don Rique TONIGHT, 10PM–8AM 🍾🔥 Last tickets in bio, groups from $16/person 🎟 #NYENYC #NewYearsEveNYC #BrooklynNYE #ReggaetonNYC #NYCNightlife
@@ -50,10 +50,10 @@ Generated: 2027-01-01T18:26:26.006Z · lookback 48h
 
 ## 3. London — Event unclear
 
-- Score: **1.9**
+- Score: **1.5**
 - Distinct buyer accounts: **1**
 - Estimated ticket requests: **1**
-- All matches: **2** · last 24h: **1**
+- All matches: **2** · last 24h: **0**
 
 - **Bluesky / ldn-pressoffice.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/ldn-pressoffice.bsky.social/post/3n5yesmmzok2p)
   Tonight, millions around the world will tune in to watch London's world-famous #NYE fireworks display! Tickets are sold out, but you can still enjoy the show live from home or at one of the capital's fantastic bars, restaurants, pubs and clubs
