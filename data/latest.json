@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:58:44.599Z",
+  "generatedAt": "2027-01-02T05:38:40.172Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,18 +18,18 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 178,
-  "marketSignals": 16,
+  "postsCollected": 168,
+  "marketSignals": 14,
   "buyerRequestSignals": 3,
   "ranked": [
     {
       "event": "Location unclear — Event unclear",
       "uniqueBuyerAccounts": 2,
       "estimatedTicketRequests": 2,
-      "totalSignals": 8,
-      "signalsLast24h": 1,
-      "explicitUrgencySignals": 6,
-      "score": 4.6,
+      "totalSignals": 6,
+      "signalsLast24h": 0,
+      "explicitUrgencySignals": 4,
+      "score": 3.7,
       "posts": [
         {
           "source": "Bluesky",
@@ -58,21 +58,6 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": false,
-          "likes": 0,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: NYE sold out",
-          "username": "yourfavecryptid.bsky.social",
-          "date": "2026-12-31T02:21:28.965Z",
-          "text": "had tickets to an event on nye that got cancelled and somehow by the grace of god landed a ticket to a previously sold out drag/burlesque show. might also have plans for earlier in the evening. i literally haven’t had new years plans for over 10 years, since i was a teenager",
-          "link": "https://bsky.app/profile/yourfavecryptid.bsky.social/post/3n5wmr7kers2h",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": true,
           "likes": 0,
           "reposts": 0
         },
@@ -132,21 +117,6 @@
           "quantity": 0,
           "ticketType": "unspecified",
           "price": "$586",
-          "explicit": true,
-          "likes": 0,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: NYE sold out",
-          "username": "mutetorres.bsky.social",
-          "date": "2026-12-31T02:50:36.740Z",
-          "text": "Tis the season for black eye peas and grapes to be sold out #mexicanaaqui #nye",
-          "link": "https://bsky.app/profile/mutetorres.bsky.social/post/3n5wofce5es2g",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
           "explicit": true,
           "likes": 0,
           "reposts": 0
@@ -260,7 +230,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": false,
-          "likes": 20,
+          "likes": 21,
           "reposts": 2
         }
       ]
@@ -270,9 +240,9 @@
       "uniqueBuyerAccounts": 0,
       "estimatedTicketRequests": 0,
       "totalSignals": 1,
-      "signalsLast24h": 1,
+      "signalsLast24h": 0,
       "explicitUrgencySignals": 1,
-      "score": 0.6,
+      "score": 0.3,
       "posts": [
         {
           "source": "Bluesky",
@@ -361,7 +331,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 20,
+      "likes": 21,
       "reposts": 2
     }
   ],
@@ -473,21 +443,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: NYE sold out",
-      "username": "yourfavecryptid.bsky.social",
-      "date": "2026-12-31T02:21:28.965Z",
-      "text": "had tickets to an event on nye that got cancelled and somehow by the grace of god landed a ticket to a previously sold out drag/burlesque show. might also have plans for earlier in the evening. i literally haven’t had new years plans for over 10 years, since i was a teenager",
-      "link": "https://bsky.app/profile/yourfavecryptid.bsky.social/post/3n5wmr7kers2h",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": true,
-      "likes": 0,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: New Year's Eve tickets",
       "username": "alondoninheritance.bsky.social",
       "date": "2026-12-31T12:40:20.546Z",
@@ -498,7 +453,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": false,
-      "likes": 20,
+      "likes": 21,
       "reposts": 2
     },
     {
@@ -587,21 +542,6 @@
       "quantity": 0,
       "ticketType": "unspecified",
       "price": "$586",
-      "explicit": true,
-      "likes": 0,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: NYE sold out",
-      "username": "mutetorres.bsky.social",
-      "date": "2026-12-31T02:50:36.740Z",
-      "text": "Tis the season for black eye peas and grapes to be sold out #mexicanaaqui #nye",
-      "link": "https://bsky.app/profile/mutetorres.bsky.social/post/3n5wofce5es2g",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
       "explicit": true,
       "likes": 0,
       "reposts": 0
