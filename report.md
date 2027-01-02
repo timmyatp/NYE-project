@@ -1,32 +1,28 @@
 # NYE Ticket Demand Intelligence
 
-Generated: 2027-01-02T05:38:40.172Z · lookback 48h
+Generated: 2027-01-02T13:04:14.802Z · lookback 48h
 
 **Coverage:** public Bluesky keyword search, Reddit public search RSS, and X guest-access timelines for configured promoters. No X cookies, account session, or paid API keys required.
 
-**Collected:** 168 unique posts; 14 NYE market matches; 3 buyer-request signals.
+**Collected:** 137 unique posts; 11 NYE market matches; 1 buyer-request signals.
 
 **Caveats:** APIs/feeds can throttle or deny access; X is limited to configured publisher timelines, not global X search. Matches/scores are heuristic, not verified transactions. Empty results do not mean zero demand. Review posts before acting.
 
 ## 1. Location unclear — Event unclear
 
-- Score: **3.7**
-- Distinct buyer accounts: **2**
-- Estimated ticket requests: **2**
-- All matches: **6** · last 24h: **0**
+- Score: **2**
+- Distinct buyer accounts: **1**
+- Estimated ticket requests: **1**
+- All matches: **4** · last 24h: **0**
 
 - **Bluesky / actualbug.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/actualbug.bsky.social/post/3n5zfi6kdwk2q)
   -mentally worth it NOW when i’m sick and going to bed before midnight on NYE after selling my tickets to the furry rave i never miss 😭😭😭 if it’s not over a thousand dollars don’t schedule me for that shit again
-- **Bluesky / eggandbacon.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/eggandbacon.bsky.social/post/3n5yattgjj22u)
-  Have bought tickets for two events tonight, as well as the train ticket I'll need to get from one to the other. Timings now confirmed - everything's in place for a busy NYE!   Bit cold out though innit...
 - **Bluesky / normative.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/normative.bsky.social/post/3n5yo5ja73s2r)
   So apparently the old Spanish NYE tradition of eating 12 grapes at midnight, which I’ve been doing since I was a kid, has turned into some kind of TikTok fad and now all the nearby grocery stores are sold out of grapes. <grumpily shakes fist>
 - **Bluesky / lynzotheheartthrob.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/lynzotheheartthrob.bsky.social/post/3n5yfpevzts2g)
   GTA VI NYE SOLD OUT LAST NIGHT BOOTS NYE SOLD OUT TODAY  PARTY GIRLS UP CLUB KIDS UP
 - **Bluesky / rhinestonemice.wtf** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/rhinestonemice.wtf/post/3n5ydshmpms2o)
   The first NYE I was sober I went to multiple sold out parties and was so underwhelmed and unimpressed by it all. If you don’t drink or do drink I think NYE is just amateur hour anyways. Think you made a good call.
-- **Bluesky / kstagecompass.bsky.social** · market signal · unspecified · $586 · [Open post](https://bsky.app/profile/kstagecompass.bsky.social/post/3n5xe27xpp22q)
-  KStage Compass Daily #03 · Dec 31: BTS sell out all 77 ARIRANG shows — 4.83M fans, a record $586.3M year · aespa's 16 sold-out markets head to Europe Jan 14 · MBC Gayo Daejejeon tonight 8:50pm KST · CNN NYE Live: Stray Kids, i-dle, TREASURE · NewJeans duo 2027 · Ji Sung wins MBC Grand Prize
 
 ## 2. NYC — Don Rique TONIGHT
 
@@ -46,15 +42,13 @@ Generated: 2027-01-02T05:38:40.172Z · lookback 48h
 
 ## 3. London — Event unclear
 
-- Score: **1.5**
-- Distinct buyer accounts: **1**
-- Estimated ticket requests: **1**
-- All matches: **2** · last 24h: **0**
+- Score: **0.3**
+- Distinct buyer accounts: **0**
+- Estimated ticket requests: **0**
+- All matches: **1** · last 24h: **0**
 
 - **Bluesky / ldn-pressoffice.bsky.social** · market signal · unspecified · not mentioned · [Open post](https://bsky.app/profile/ldn-pressoffice.bsky.social/post/3n5yesmmzok2p)
   Tonight, millions around the world will tune in to watch London's world-famous #NYE fireworks display! Tickets are sold out, but you can still enjoy the show live from home or at one of the capital's fantastic bars, restaurants, pubs and clubs
-- **Bluesky / alondoninheritance.bsky.social** · 1 ticket(s) · unspecified · not mentioned · [Open post](https://bsky.app/profile/alondoninheritance.bsky.social/post/3n5xpdsy5hs2o)
-  My annual post about being in Trafalgar Square on New Year's Eve, forty five years ago in 1981. No fireworks, no need for tickets. More photos here: alondoninheritance.com/eventsandcer...
 
 ## 4. Location unclear — MSG
 

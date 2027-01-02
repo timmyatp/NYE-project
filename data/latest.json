@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:38:40.172Z",
+  "generatedAt": "2027-01-02T13:04:14.802Z",
   "windowHours": 48,
   "sourceAccounts": [
     "dicefm",
@@ -18,18 +18,18 @@
     "New Year Eve party tickets",
     "NYE sold out"
   ],
-  "postsCollected": 168,
-  "marketSignals": 14,
-  "buyerRequestSignals": 3,
+  "postsCollected": 137,
+  "marketSignals": 11,
+  "buyerRequestSignals": 1,
   "ranked": [
     {
       "event": "Location unclear — Event unclear",
-      "uniqueBuyerAccounts": 2,
-      "estimatedTicketRequests": 2,
-      "totalSignals": 6,
+      "uniqueBuyerAccounts": 1,
+      "estimatedTicketRequests": 1,
+      "totalSignals": 4,
       "signalsLast24h": 0,
-      "explicitUrgencySignals": 4,
-      "score": 3.7,
+      "explicitUrgencySignals": 3,
+      "score": 2,
       "posts": [
         {
           "source": "Bluesky",
@@ -48,21 +48,6 @@
         },
         {
           "source": "Bluesky",
-          "account": "keyword: NYE tickets",
-          "username": "eggandbacon.bsky.social",
-          "date": "2026-12-31T17:53:31.500Z",
-          "text": "Have bought tickets for two events tonight, as well as the train ticket I'll need to get from one to the other. Timings now confirmed - everything's in place for a busy NYE! \n\nBit cold out though innit...",
-          "link": "https://bsky.app/profile/eggandbacon.bsky.social/post/3n5yattgjj22u",
-          "buyer": true,
-          "quantity": 1,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": false,
-          "likes": 0,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
           "account": "keyword: NYE sold out",
           "username": "normative.bsky.social",
           "date": "2026-12-31T21:51:34.992Z",
@@ -73,7 +58,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 146,
+          "likes": 147,
           "reposts": 17
         },
         {
@@ -104,21 +89,6 @@
           "price": "not mentioned",
           "explicit": true,
           "likes": 1,
-          "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: NYE sold out",
-          "username": "kstagecompass.bsky.social",
-          "date": "2026-12-31T09:18:07.443Z",
-          "text": "KStage Compass Daily #03 · Dec 31: BTS sell out all 77 ARIRANG shows — 4.83M fans, a record $586.3M year · aespa's 16 sold-out markets head to Europe Jan 14 · MBC Gayo Daejejeon tonight 8:50pm KST · CNN NYE Live: Stray Kids, i-dle, TREASURE · NewJeans duo 2027 · Ji Sung wins MBC Grand Prize",
-          "link": "https://bsky.app/profile/kstagecompass.bsky.social/post/3n5xe27xpp22q",
-          "buyer": false,
-          "quantity": 0,
-          "ticketType": "unspecified",
-          "price": "$586",
-          "explicit": true,
-          "likes": 0,
           "reposts": 0
         }
       ]
@@ -196,12 +166,12 @@
     },
     {
       "event": "London — Event unclear",
-      "uniqueBuyerAccounts": 1,
-      "estimatedTicketRequests": 1,
-      "totalSignals": 2,
+      "uniqueBuyerAccounts": 0,
+      "estimatedTicketRequests": 0,
+      "totalSignals": 1,
       "signalsLast24h": 0,
       "explicitUrgencySignals": 1,
-      "score": 1.5,
+      "score": 0.3,
       "posts": [
         {
           "source": "Bluesky",
@@ -217,21 +187,6 @@
           "explicit": true,
           "likes": 0,
           "reposts": 0
-        },
-        {
-          "source": "Bluesky",
-          "account": "keyword: New Year's Eve tickets",
-          "username": "alondoninheritance.bsky.social",
-          "date": "2026-12-31T12:40:20.546Z",
-          "text": "My annual post about being in Trafalgar Square on New Year's Eve, forty five years ago in 1981. No fireworks, no need for tickets. More photos here: alondoninheritance.com/eventsandcer...",
-          "link": "https://bsky.app/profile/alondoninheritance.bsky.social/post/3n5xpdsy5hs2o",
-          "buyer": true,
-          "quantity": 1,
-          "ticketType": "unspecified",
-          "price": "not mentioned",
-          "explicit": false,
-          "likes": 21,
-          "reposts": 2
         }
       ]
     },
@@ -282,7 +237,7 @@
           "ticketType": "unspecified",
           "price": "not mentioned",
           "explicit": true,
-          "likes": 5,
+          "likes": 6,
           "reposts": 0
         }
       ]
@@ -303,36 +258,6 @@
       "explicit": false,
       "likes": 1,
       "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: NYE tickets",
-      "username": "eggandbacon.bsky.social",
-      "date": "2026-12-31T17:53:31.500Z",
-      "text": "Have bought tickets for two events tonight, as well as the train ticket I'll need to get from one to the other. Timings now confirmed - everything's in place for a busy NYE! \n\nBit cold out though innit...",
-      "link": "https://bsky.app/profile/eggandbacon.bsky.social/post/3n5yattgjj22u",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 0,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: New Year's Eve tickets",
-      "username": "alondoninheritance.bsky.social",
-      "date": "2026-12-31T12:40:20.546Z",
-      "text": "My annual post about being in Trafalgar Square on New Year's Eve, forty five years ago in 1981. No fireworks, no need for tickets. More photos here: alondoninheritance.com/eventsandcer...",
-      "link": "https://bsky.app/profile/alondoninheritance.bsky.social/post/3n5xpdsy5hs2o",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 21,
-      "reposts": 2
     }
   ],
   "allSignals": [
@@ -399,21 +324,6 @@
     {
       "source": "Bluesky",
       "account": "keyword: NYE tickets",
-      "username": "eggandbacon.bsky.social",
-      "date": "2026-12-31T17:53:31.500Z",
-      "text": "Have bought tickets for two events tonight, as well as the train ticket I'll need to get from one to the other. Timings now confirmed - everything's in place for a busy NYE! \n\nBit cold out though innit...",
-      "link": "https://bsky.app/profile/eggandbacon.bsky.social/post/3n5yattgjj22u",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 0,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: NYE tickets",
       "username": "nycpartycruise.bsky.social",
       "date": "2026-12-31T17:15:55.235Z",
       "text": "NYE checklist: fit ✅ the girls ✅ champagne ✅ tickets… 👀\nReggaeton Brooklyn at Don Rique TONIGHT, 10PM–8AM 🍾🔥\nLast tickets in bio, groups from $16/person 🎟\n#NYENYC #NewYearsEveNYC #BrooklynNYE #ReggaetonNYC #NYCNightlife",
@@ -443,21 +353,6 @@
     },
     {
       "source": "Bluesky",
-      "account": "keyword: New Year's Eve tickets",
-      "username": "alondoninheritance.bsky.social",
-      "date": "2026-12-31T12:40:20.546Z",
-      "text": "My annual post about being in Trafalgar Square on New Year's Eve, forty five years ago in 1981. No fireworks, no need for tickets. More photos here: alondoninheritance.com/eventsandcer...",
-      "link": "https://bsky.app/profile/alondoninheritance.bsky.social/post/3n5xpdsy5hs2o",
-      "buyer": true,
-      "quantity": 1,
-      "ticketType": "unspecified",
-      "price": "not mentioned",
-      "explicit": false,
-      "likes": 21,
-      "reposts": 2
-    },
-    {
-      "source": "Bluesky",
       "account": "keyword: NYE sold out",
       "username": "festgirl.bsky.social",
       "date": "2027-01-01T01:58:28.045Z",
@@ -483,7 +378,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 146,
+      "likes": 147,
       "reposts": 17
     },
     {
@@ -528,22 +423,7 @@
       "ticketType": "unspecified",
       "price": "not mentioned",
       "explicit": true,
-      "likes": 5,
-      "reposts": 0
-    },
-    {
-      "source": "Bluesky",
-      "account": "keyword: NYE sold out",
-      "username": "kstagecompass.bsky.social",
-      "date": "2026-12-31T09:18:07.443Z",
-      "text": "KStage Compass Daily #03 · Dec 31: BTS sell out all 77 ARIRANG shows — 4.83M fans, a record $586.3M year · aespa's 16 sold-out markets head to Europe Jan 14 · MBC Gayo Daejejeon tonight 8:50pm KST · CNN NYE Live: Stray Kids, i-dle, TREASURE · NewJeans duo 2027 · Ji Sung wins MBC Grand Prize",
-      "link": "https://bsky.app/profile/kstagecompass.bsky.social/post/3n5xe27xpp22q",
-      "buyer": false,
-      "quantity": 0,
-      "ticketType": "unspecified",
-      "price": "$586",
-      "explicit": true,
-      "likes": 0,
+      "likes": 6,
       "reposts": 0
     }
   ]
